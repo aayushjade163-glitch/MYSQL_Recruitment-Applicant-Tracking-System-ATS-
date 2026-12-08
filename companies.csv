@@ -1,0 +1,31 @@
+company_id,company_name,industry,company_size,headquarters_city,company_type
+1,Nexora Technologies,IT Services,Large,Pune,Service
+2,Quantum Byte Software,Software Products,Medium,Bengaluru,Product
+3,CloudNine Systems,Cloud Computing,Medium,Hyderabad,Product
+4,DataSphere Analytics,Data Analytics & AI,Medium,Pune,Service
+5,CyberShield Infosec,Cybersecurity,Small,Chennai,Service
+6,Infynex Global Services,IT Services,Enterprise,Bengaluru,Service
+7,Vahan Motors,Automotive,Enterprise,Pune,Manufacturing
+8,Sahyadri Auto Components,Automotive Components,Large,Nashik,Manufacturing
+9,Precision Forge Industries,Heavy Engineering,Large,Chennai,Manufacturing
+10,Tejas Electronics,Electronics Manufacturing,Medium,Bengaluru,Manufacturing
+11,Voltrix Power Systems,Power & Energy,Large,Ahmedabad,Manufacturing
+12,AutoMech Robotics,Robotics & Automation,Small,Coimbatore,Product
+13,ThermoAir Climate Solutions,HVAC & Refrigeration,Medium,Pune,Manufacturing
+14,Bharat National Bank,Banking,Enterprise,Mumbai,Banking
+15,Sapphire Capital,Investment Banking,Large,Mumbai,Banking
+16,Trustline Finserv,Financial Services (NBFC),Medium,Delhi,Financial Services
+17,Meridian Life Insurance,Insurance,Large,Mumbai,Financial Services
+18,Strategix Consulting,Management Consulting,Large,Gurugram,Consulting
+19,AuditPrime Associates,Accounting & Audit,Medium,Mumbai,Consulting
+20,LexAxis Legal Advisors,Legal Services,Small,Delhi,Consulting
+21,UrbanKart,E-commerce,Large,Bengaluru,Retail
+22,FreshBasket Retail,Retail & FMCG,Large,Mumbai,Retail
+23,StyleNest Fashion,Fashion Retail,Medium,Jaipur,Retail
+24,LifeCare Hospitals,Healthcare,Large,Hyderabad,Healthcare
+25,MediNova Pharma,Pharmaceuticals,Large,Vadodara,Healthcare
+26,SwiftRoute Logistics,Logistics,Large,Mumbai,Logistics
+27,CargoLink Supply Chain,Supply Chain & Warehousing,Medium,Chennai,Logistics
+28,ConnectIndia Telecom,Telecommunications,Enterprise,Delhi,Telecom
+29,SkyNet Broadband,Telecommunications,Medium,Hyderabad,Telecom
+30,EduSpark Learning,EdTech,Medium,Noida,Product

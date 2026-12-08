@@ -1,0 +1,501 @@
+candidate_id,candidate_name,gender,highest_qualification,specialisation,years_of_experience,current_city,primary_skill_area,email
+1,Charu Bhosale,Female,BBA,Human Resource Management,7,Delhi,Talent Acquisition,charu.bhosale@gmail.com
+2,Rashmi Chopra,Female,B.E.,Electrical Engineering,10,Indore,Electrical Systems,rashmi.chopra@gmail.com
+3,Abhishek Sheikh,Male,MBA,Finance,14,Aurangabad,Financial Analysis,abhishek.sheikh@rediffmail.com
+4,Neha Khanna,Female,MBA,Finance,18,Noida,Financial Analysis,neha.khanna@gmail.com
+5,Ankit Patel,Male,B.E.,Industrial Engineering,0,Kochi,Manufacturing & Production,ankit.patel@gmail.com
+6,Gurleen Nayak,Female,MBA,Human Resource Management,14,Bengaluru,Human Resources,gurleen.nayak@yahoo.in
+7,Nisha Nair,Female,M.Tech,Cyber Security,4,Mumbai,Cybersecurity & Networking,nisha.nair@gmail.com
+8,Parth Shinde,Male,B.Com,Finance,6,Mumbai,Financial Analysis,parth.shinde@gmail.com
+9,Kritika Bose,Female,BBA,General Management,0,Bengaluru,Sales & Business Development,kritika.bose@gmail.com
+10,Jayesh Thakur,Male,B.E.,Production Engineering,2,Kolkata,Quality & Maintenance,jayesh.thakur@yahoo.in
+11,Vinay Chopra,Male,M.Sc.,Computer Science,6,Delhi,Database & SQL,vinay.chopra@rediffmail.com
+12,Madhuri Chatterjee,Female,B.E.,Mechanical Engineering,4,Coimbatore,Manufacturing & Production,madhuri.chatterjee@gmail.com
+13,Manish Bose,Male,B.E.,Electronics and Telecommunication Engineering,9,Hyderabad,Cybersecurity & Networking,manish.bose@gmail.com
+14,Vinay Patil,Male,B.A.,Economics,5,Hyderabad,Brand & Market Research,vinay.patil@rediffmail.com
+15,Namrata Shinde,Female,M.Tech,Automotive Engineering,1,Nashik,Automotive Engineering,namrata.shinde@gmail.com
+16,Harsh Bhosale,Male,BBA,Marketing,1,Chandigarh,Digital Marketing,harsh.bhosale@gmail.com
+17,Kritika Saxena,Female,MBA,Marketing,6,Ahmedabad,Brand & Market Research,kritika.saxena@gmail.com
+18,Gaurav Agarwal,Male,B.E.,Mechanical Engineering,3,Bengaluru,Robotics & Mechatronics,gaurav.agarwal@outlook.com
+19,Gaurav Kulkarni,Male,B.E.,Mechanical Engineering,4,Indore,Manufacturing & Production,gaurav.kulkarni@gmail.com
+20,Pankaj Chowdhury,Male,B.Tech,Electronics and Communication Engineering,1,Pune,Electronics & Embedded,pankaj.chowdhury@gmail.com
+21,Devendra Trivedi,Male,M.Tech,Control Systems,5,Bengaluru,Instrumentation & Automation,devendra.trivedi@gmail.com
+22,Parth Pereira,Male,B.Tech,Computer Science and Engineering,3,Hyderabad,Software Development,parth.pereira@gmail.com
+23,Deepak Ansari,Male,B.Com,Commerce,8,Delhi,Sales & Business Development,deepak.ansari@yahoo.in
+24,Anirudh Gaikwad,Male,BBA,Marketing,5,Kolkata,Brand & Market Research,anirudh.gaikwad@gmail.com
+25,Dhanashree Sundaram,Female,B.Tech,Computer Science and Engineering,7,Bengaluru,Cybersecurity & Networking,dhanashree.sundaram@yahoo.in
+26,Balaji Jadhav,Male,B.E.,Mechanical Engineering,13,Mumbai,Project & Product Management,balaji.jadhav@gmail.com
+27,Trisha Sandhu,Female,B.Com,Commerce,3,Chennai,Talent Acquisition,trisha.sandhu@gmail.com
+28,Chaitra Reddy,Female,MBA,Marketing,11,Nashik,Project & Product Management,chaitra.reddy@gmail.com
+29,Rutuja Nayak,Female,BBA,Logistics and Supply Chain,5,Hyderabad,Operations & Supply Chain,rutuja.nayak@outlook.com
+30,Vivaan Desai,Male,B.Tech,Computer Science and Engineering,10,Nashik,Project & Product Management,vivaan.desai@gmail.com
+31,Abhishek Krishnan,Male,B.E.,Industrial Engineering,0,Gurugram,Manufacturing & Production,abhishek.krishnan@rediffmail.com
+32,Arvind Naidu,Male,MCA,Computer Applications,2,Chennai,Software Development,arvind.naidu@gmail.com
+33,Kishore Solanki,Male,B.A. LL.B.,Law,1,Delhi,Legal,kishore.solanki@rediffmail.com
+34,Mrunal Kumar,Female,BCA,Computer Applications,3,Bengaluru,Software Testing,mrunal.kumar@gmail.com
+35,Shubham Jadhav,Male,B.Com,Taxation,1,Mumbai,Accounting & Taxation,shubham.jadhav@yahoo.in
+36,Kunal Shetty,Male,B.Tech,Computer Science and Engineering,1,Bengaluru,Software Development,kunal.shetty@outlook.com
+37,Neha Ansari,Female,MBA,Information Technology Management,2,Pune,Business Analysis,neha.ansari@rediffmail.com
+38,Sakshi More,Female,LL.M.,Corporate Law,3,Chennai,Legal,sakshi.more@gmail.com
+39,Kunal Menon,Male,B.E.,Computer Engineering,3,Chennai,Data Science & AI,kunal.menon@yahoo.in
+40,Yamini Solanki,Female,BBA,General Management,7,Mumbai,Sales & Business Development,yamini.solanki@outlook.com
+41,Sonali Naik,Female,B.Tech,Computer Science and Engineering,5,Vadodara,Cybersecurity & Networking,sonali.naik@outlook.com
+42,Tarun Banerjee,Male,M.Sc.,Statistics,5,Pune,Data Science & AI,tarun.banerjee@gmail.com
+43,Nikhil Rathore,Male,B.A. LL.B.,Law,2,Hyderabad,Legal,nikhil.rathore@yahoo.in
+44,Trisha Kaur,Female,BCA,Computer Applications,1,Jaipur,Customer Support,trisha.kaur@gmail.com
+45,Fatima Naik,Female,M.Tech,Embedded Systems,10,Mumbai,Electronics & Embedded,fatima.naik@gmail.com
+46,Ritesh Jadhav,Male,MBA,Banking and Finance,0,Indore,Banking & Credit Risk,ritesh.jadhav@gmail.com
+47,Anjali Kulkarni,Female,B.Sc.,Mathematics,1,Delhi,Data Analytics,anjali.kulkarni@yahoo.in
+48,Ritesh Gill,Male,B.E.,Industrial Engineering,6,Chandigarh,Operations & Supply Chain,ritesh.gill@gmail.com
+49,Sachin Mukherjee,Male,B.Com,Commerce,2,Coimbatore,Sales & Business Development,sachin.mukherjee@outlook.com
+50,Tarun Joshi,Male,B.E.,Electronics Engineering,3,Bengaluru,Electronics & Embedded,tarun.joshi@gmail.com
+51,Diya Iyengar,Female,B.Tech,Electrical Engineering,7,Bengaluru,Electrical Systems,diya.iyengar@gmail.com
+52,Deepika Patel,Female,M.Tech,Computer Science and Engineering,6,Pune,Cloud & DevOps,deepika.patel@yahoo.in
+53,Suresh Chopra,Male,B.Tech,Computer Science and Engineering,1,Nagpur,Software Development,suresh.chopra@yahoo.in
+54,Lavanya Kumar,Female,B.Tech,Computer Science and Engineering,6,Bengaluru,Data Science & AI,lavanya.kumar@yahoo.in
+55,Simran Chauhan,Female,B.E.,Mechanical Engineering,1,Mumbai,Manufacturing & Production,simran.chauhan@gmail.com
+56,Isha Sen,Female,B.E.,Electrical Engineering,5,Nashik,Electrical Systems,isha.sen@gmail.com
+57,Tanvi Kumar,Female,B.E.,Mechanical Engineering,0,Nagpur,Quality & Maintenance,tanvi.kumar@gmail.com
+58,Farhan Pereira,Male,BBA,Sales and Marketing,14,Bengaluru,Sales & Business Development,farhan.pereira@gmail.com
+59,Rutuja Chauhan,Female,B.Tech,Computer Science and Engineering,2,Mumbai,Software Development,rutuja.chauhan@outlook.com
+60,Kunal Nair,Male,B.Tech,Computer Science and Engineering,9,Mumbai,Project & Product Management,kunal.nair@gmail.com
+61,Payal Pawar,Female,B.E.,Automobile Engineering,1,Delhi,Automotive Engineering,payal.pawar@gmail.com
+62,Komal Qureshi,Female,MBA,Operations Management,5,Indore,Operations & Supply Chain,komal.qureshi@gmail.com
+63,Tarun Krishnan,Male,MCA,Computer Applications,5,Nagpur,Database & SQL,tarun.krishnan@outlook.com
+64,Rutuja Malhotra,Female,B.Tech,Electrical Engineering,9,Bengaluru,Electrical Systems,rutuja.malhotra@outlook.com
+65,Neha Mehta,Female,B.Tech,Electrical Engineering,9,Hyderabad,Electrical Systems,neha.mehta@gmail.com
+66,Vaishnavi Gupta,Female,MBA,Finance,5,Pune,Banking & Credit Risk,vaishnavi.gupta@rediffmail.com
+67,Vijay Iyer,Male,MBA,Marketing,4,Nashik,Brand & Market Research,vijay.iyer@yahoo.in
+68,Uma Kumar,Female,B.E.,Mechanical Engineering,0,Mumbai,Automotive Engineering,uma.kumar@outlook.com
+69,Nisha Khanna,Female,MBA,Finance,9,Bengaluru,Financial Analysis,nisha.khanna@gmail.com
+70,Namrata Yadav,Female,B.Sc.,Mathematics,3,Delhi,Data Analytics,namrata.yadav@gmail.com
+71,Karthik Tiwari,Male,BBA,Human Resource Management,3,Nagpur,Human Resources,karthik.tiwari@yahoo.in
+72,Aishwarya Pandey,Female,B.E.,Information Technology,12,Pune,Software Testing,aishwarya.pandey@gmail.com
+73,Deepak Pillai,Male,B.E.,Mechanical Engineering,0,Noida,Quality & Maintenance,deepak.pillai@gmail.com
+74,Rahul Venkatesh,Male,M.Sc.,Computer Science,4,Mumbai,Software Development,rahul.venkatesh@outlook.com
+75,Rohan Thakur,Male,MBA,Business Analytics,5,Noida,Business Analysis,rohan.thakur@rediffmail.com
+76,Rakesh Dubey,Male,MBA,Finance,12,Gurugram,Financial Analysis,rakesh.dubey@rediffmail.com
+77,Sachin Kulkarni,Male,MBA,Marketing,3,Pune,Brand & Market Research,sachin.kulkarni@yahoo.in
+78,Ganesh Reddy,Male,BBA,Human Resource Management,2,Chandigarh,Human Resources,ganesh.reddy@gmail.com
+79,Deepak Chowdhury,Male,LL.B.,Law,1,Vadodara,Legal,deepak.chowdhury@gmail.com
+80,Harsh Mukherjee,Male,M.A.,Psychology,3,Nashik,Human Resources,harsh.mukherjee@gmail.com
+81,Suresh Deshmukh,Male,B.Tech,Computer Science and Engineering,1,Pune,Business Analysis,suresh.deshmukh@yahoo.in
+82,Komal Malhotra,Female,BBA,Human Resource Management,3,Bengaluru,Talent Acquisition,komal.malhotra@gmail.com
+83,Ishita Solanki,Female,B.E.,Mechanical Engineering,4,Delhi,Manufacturing & Production,ishita.solanki@outlook.com
+84,Vaishnavi Sen,Female,BCA,Computer Applications,6,Bhopal,Software Development,vaishnavi.sen@gmail.com
+85,Mahesh Verma,Male,MBA,Supply Chain Management,4,Pune,Operations & Supply Chain,mahesh.verma@yahoo.in
+86,Tejas Verma,Male,MBA,Finance,7,Ahmedabad,Financial Analysis,tejas.verma@yahoo.in
+87,Zubin Sandhu,Male,MBA,Business Analytics,2,Gurugram,Business Analysis,zubin.sandhu@yahoo.in
+88,Rajesh Sundaram,Male,BBA,Human Resource Management,7,Bengaluru,Talent Acquisition,rajesh.sundaram@gmail.com
+89,Sneha Gaikwad,Female,B.Com,Banking and Insurance,5,Bengaluru,Banking & Credit Risk,sneha.gaikwad@gmail.com
+90,Sachin Subramanian,Male,B.Tech,Artificial Intelligence and Machine Learning,6,Chennai,Data Science & AI,sachin.subramanian@gmail.com
+91,Siddharth Das,Male,MBA,Marketing,6,Chennai,Sales & Business Development,siddharth.das@gmail.com
+92,Hemant Mukherjee,Male,B.Com,Banking and Insurance,0,Delhi,Banking & Credit Risk,hemant.mukherjee@gmail.com
+93,Sanjay Pereira,Male,CA,Chartered Accountancy,3,Hyderabad,Accounting & Taxation,sanjay.pereira@yahoo.in
+94,Hemant Trivedi,Male,M.Tech,Mechanical Engineering (Design),3,Gurugram,Mechanical Design & CAD,hemant.trivedi@yahoo.in
+95,Trisha Khan,Female,B.E.,Electronics and Telecommunication Engineering,1,Bengaluru,Electronics & Embedded,trisha.khan@rediffmail.com
+96,Shubham Chauhan,Male,B.Tech,Computer Science and Engineering,2,Chennai,Software Development,shubham.chauhan@yahoo.in
+97,Sowmya Venkatesh,Female,MBA,Human Resource Management,8,Indore,Talent Acquisition,sowmya.venkatesh@yahoo.in
+98,Uma Sharma,Female,M.A.,Psychology,4,Mumbai,Human Resources,uma.sharma@yahoo.in
+99,Zoya Sharma,Female,MBA,Human Resource Management,0,Bengaluru,Human Resources,zoya.sharma@outlook.com
+100,Komal Singh,Female,B.Tech,Computer Science and Engineering,10,Kolkata,Project & Product Management,komal.singh@gmail.com
+101,Payal Sheikh,Female,B.E.,Mechanical Engineering,3,Bengaluru,Mechanical Design & CAD,payal.sheikh@yahoo.in
+102,Rajesh Reddy,Male,B.E.,Information Technology,8,Bengaluru,Cloud & DevOps,rajesh.reddy@gmail.com
+103,Nisha Verma,Female,B.E.,Information Technology,10,Mumbai,Cloud & DevOps,nisha.verma@gmail.com
+104,Divya Bhatia,Female,B.Sc.,Information Technology,3,Pune,Cybersecurity & Networking,divya.bhatia@outlook.com
+105,Pankaj Gill,Male,M.Tech,Power Systems,16,Kolkata,Electrical Systems,pankaj.gill@gmail.com
+106,Gayatri Kumar,Female,B.Tech,Production Engineering,2,Chennai,Manufacturing & Production,gayatri.kumar@gmail.com
+107,Ankit Sundaram,Male,BBA,General Management,0,Mumbai,Business Analysis,ankit.sundaram@gmail.com
+108,Rahul Rao,Male,M.Tech,Embedded Systems,8,Pune,Electronics & Embedded,rahul.rao@gmail.com
+109,Kritika Banerjee,Female,MBA,Finance,11,Vadodara,Financial Analysis,kritika.banerjee@gmail.com
+110,Bhumika Sen,Female,LL.B.,Law,7,Kolkata,Legal,bhumika.sen@outlook.com
+111,Tejas Patil,Male,M.Tech,Embedded Systems,9,Gurugram,Electronics & Embedded,tejas.patil@gmail.com
+112,Rohan Naik,Male,MBA,Marketing,7,Gurugram,Digital Marketing,rohan.naik@gmail.com
+113,Riya Deshmukh,Female,M.Tech,Cyber Security,4,Mumbai,Cybersecurity & Networking,riya.deshmukh@gmail.com
+114,Yamini Pandey,Female,MCA,Computer Applications,3,Coimbatore,Software Development,yamini.pandey@gmail.com
+115,Vikram Mehta,Male,B.Tech,Electronics and Communication Engineering,9,Noida,Electronics & Embedded,vikram.mehta@gmail.com
+116,Madhuri Sandhu,Female,BBA,Logistics and Supply Chain,5,Mumbai,Operations & Supply Chain,madhuri.sandhu@outlook.com
+117,Bhavna Rao,Female,MBA,Business Analytics,2,Mumbai,Data Analytics,bhavna.rao@yahoo.in
+118,Nitin Mishra,Male,B.Sc.,Information Technology,10,Noida,Cybersecurity & Networking,nitin.mishra@rediffmail.com
+119,Yamini Mehta,Female,B.E.,Computer Engineering,1,Bengaluru,Software Development,yamini.mehta@yahoo.in
+120,Tanya Hegde,Female,B.Com,Accounting and Finance,4,Bengaluru,Accounting & Taxation,tanya.hegde@outlook.com
+121,Mrunal Malhotra,Female,B.E.,Electronics and Telecommunication Engineering,7,Mumbai,Cybersecurity & Networking,mrunal.malhotra@yahoo.in
+122,Mrunal Tiwari,Female,BCA,Computer Applications,2,Gurugram,Software Development,mrunal.tiwari@outlook.com
+123,Chaitra Singh,Female,B.Tech,Computer Science and Engineering,0,Pune,Software Development,chaitra.singh@gmail.com
+124,Imran Singh,Male,MBA,Finance,10,Noida,Financial Analysis,imran.singh@gmail.com
+125,Farhan Pawar,Male,MBA,Human Resource Management,0,Pune,Human Resources,farhan.pawar@gmail.com
+126,Imran Kapoor,Male,B.Com,Commerce,2,Coimbatore,Talent Acquisition,imran.kapoor@gmail.com
+127,Farhan Raman,Male,MBA,Business Management,9,Hyderabad,Sales & Business Development,farhan.raman@gmail.com
+128,Parth Naik,Male,B.Tech,Mechanical Engineering,5,Chandigarh,Operations & Supply Chain,parth.naik@outlook.com
+129,Zoya Dubey,Female,B.E.,Mechanical Engineering,1,Bengaluru,Quality & Maintenance,zoya.dubey@gmail.com
+130,Hemant Banerjee,Male,B.E.,Industrial Engineering,4,Hyderabad,Manufacturing & Production,hemant.banerjee@gmail.com
+131,Amit Raman,Male,MBA,Human Resource Management,3,Mumbai,Talent Acquisition,amit.raman@yahoo.in
+132,Gayatri Chopra,Female,B.E.,Mechanical Engineering,2,Chennai,Manufacturing & Production,gayatri.chopra@outlook.com
+133,Tanya Shah,Female,MBA,Human Resource Management,3,Mumbai,Human Resources,tanya.shah@outlook.com
+134,Vijay Kapoor,Male,B.E.,Mechanical Engineering,2,Hyderabad,Manufacturing & Production,vijay.kapoor@gmail.com
+135,Kishore Kaur,Male,MBA,Human Resource Management,6,Bengaluru,Talent Acquisition,kishore.kaur@yahoo.in
+136,Lokesh Sen,Male,B.E.,Automobile Engineering,0,Pune,Automotive Engineering,lokesh.sen@outlook.com
+137,Zoya Agarwal,Female,B.E.,Instrumentation Engineering,4,Chennai,Instrumentation & Automation,zoya.agarwal@yahoo.in
+138,Simran Srivastava,Female,BBA,Logistics and Supply Chain,2,Chandigarh,Operations & Supply Chain,simran.srivastava@gmail.com
+139,Shruti Bose,Female,B.E.,Industrial Engineering,2,Indore,Operations & Supply Chain,shruti.bose@gmail.com
+140,Yash Menon,Male,B.E.,Mechanical Engineering,4,Hyderabad,Mechanical Design & CAD,yash.menon@yahoo.in
+141,Yamini Gupta,Female,MBA,Operations Management,6,Pune,Operations & Supply Chain,yamini.gupta@yahoo.in
+142,Trisha Thakur,Female,B.Tech,Computer Science and Engineering,6,Mumbai,Software Testing,trisha.thakur@gmail.com
+143,Varun Jain,Male,M.Tech,Power Systems,9,Nashik,Electrical Systems,varun.jain@gmail.com
+144,Prasad Patil,Male,M.Sc.,Statistics,4,Hyderabad,Banking & Credit Risk,prasad.patil@gmail.com
+145,Nitin Iyengar,Male,B.Tech,Mechanical Engineering,2,Gurugram,Thermal & HVAC,nitin.iyengar@gmail.com
+146,Kritika Chatterjee,Female,B.Tech,Information Technology,8,Delhi,Software Development,kritika.chatterjee@gmail.com
+147,Ananya Bhosale,Female,M.Tech,Data Science,3,Pune,Data Science & AI,ananya.bhosale@yahoo.in
+148,Mahesh Sundaram,Male,B.Tech,Computer Science and Engineering,3,Bengaluru,Cloud & DevOps,mahesh.sundaram@gmail.com
+149,Ayesha Singh,Female,B.Tech,Electrical Engineering,5,Delhi,Instrumentation & Automation,ayesha.singh@gmail.com
+150,Aarav Kaur,Male,B.Tech,Mechanical Engineering,3,Mumbai,Manufacturing & Production,aarav.kaur@rediffmail.com
+151,Mohit Pandey,Male,B.Tech,Automobile Engineering,1,Nashik,Automotive Engineering,mohit.pandey@yahoo.in
+152,Rutuja Pawar,Female,B.E.,Electronics and Telecommunication Engineering,2,Pune,Electronics & Embedded,rutuja.pawar@yahoo.in
+153,Gurleen Pawar,Female,BBA,Banking and Finance,5,Pune,Banking & Credit Risk,gurleen.pawar@outlook.com
+154,Isha Iyengar,Female,MBA,Human Resource Management,14,Pune,Human Resources,isha.iyengar@yahoo.in
+155,Imran Nair,Male,BCA,Computer Applications,3,Kolkata,Customer Support,imran.nair@gmail.com
+156,Sandeep Patil,Male,B.Tech,Information Technology,2,Jaipur,Software Development,sandeep.patil@yahoo.in
+157,Ayesha Chowdhury,Female,BBA,Human Resource Management,6,Hyderabad,Talent Acquisition,ayesha.chowdhury@outlook.com
+158,Prasad Kulkarni,Male,M.Tech,Manufacturing Engineering,6,Mumbai,Manufacturing & Production,prasad.kulkarni@gmail.com
+159,Yamini Ansari,Female,M.Tech,Computer Science and Engineering,8,Indore,Software Development,yamini.ansari@gmail.com
+160,Vikram Srivastava,Male,B.E.,Mechanical Engineering,1,Noida,Automotive Engineering,vikram.srivastava@rediffmail.com
+161,Revathi Nair,Female,PGDM,Finance,4,Pune,Financial Analysis,revathi.nair@outlook.com
+162,Zoya Nair,Female,MBA,Operations Management,1,Hyderabad,Operations & Supply Chain,zoya.nair@gmail.com
+163,Dhanashree Bose,Female,B.Tech,Information Technology,4,Pune,Software Development,dhanashree.bose@yahoo.in
+164,Meera Pandey,Female,MBA,Information Technology Management,1,Mumbai,Business Analysis,meera.pandey@yahoo.in
+165,Sonali Gupta,Female,MBA,Business Analytics,3,Vadodara,Business Analysis,sonali.gupta@gmail.com
+166,Gurleen Trivedi,Female,B.Tech,Computer Science and Engineering,3,Chennai,Cloud & DevOps,gurleen.trivedi@yahoo.in
+167,Amit Nair,Male,MBA,Business Management,1,Delhi,Sales & Business Development,amit.nair@yahoo.in
+168,Nikhil Malhotra,Male,BBA,General Management,1,Mumbai,Sales & Business Development,nikhil.malhotra@gmail.com
+169,Arjun Naidu,Male,B.E.,Computer Engineering,3,Delhi,Data Science & AI,arjun.naidu@gmail.com
+170,Zubin Pawar,Male,MBA,Banking and Finance,2,Hyderabad,Banking & Credit Risk,zubin.pawar@gmail.com
+171,Jayesh Trivedi,Male,MBA,Banking and Finance,6,Hyderabad,Banking & Credit Risk,jayesh.trivedi@gmail.com
+172,Rashmi Kapoor,Female,MBA,Human Resource Management,5,Gurugram,Talent Acquisition,rashmi.kapoor@gmail.com
+173,Shubham Chopra,Male,B.Tech,Computer Science and Engineering,0,Coimbatore,Data Analytics,shubham.chopra@outlook.com
+174,Zubin Sen,Male,B.Tech,Mechanical Engineering,7,Bengaluru,Manufacturing & Production,zubin.sen@gmail.com
+175,Shubham Kumar,Male,MCA,Computer Applications,1,Pune,Software Testing,shubham.kumar@yahoo.in
+176,Anirudh Chopra,Male,B.E.,Electronics Engineering,3,Nagpur,Electronics & Embedded,anirudh.chopra@gmail.com
+177,Namrata Mishra,Female,BBA,Logistics and Supply Chain,8,Indore,Operations & Supply Chain,namrata.mishra@gmail.com
+178,Charu Yadav,Female,MBA,Business Analytics,5,Hyderabad,Business Analysis,charu.yadav@gmail.com
+179,Lokesh Singh,Male,PGDM,Human Resources,0,Chennai,Human Resources,lokesh.singh@rediffmail.com
+180,Tejas Sen,Male,B.E.,Mechanical Engineering,4,Pune,Quality & Maintenance,tejas.sen@outlook.com
+181,Sachin Gaikwad,Male,BBA,Human Resource Management,4,Kolkata,Talent Acquisition,sachin.gaikwad@gmail.com
+182,Tejas Chauhan,Male,MBA,Marketing,14,Bengaluru,Sales & Business Development,tejas.chauhan@gmail.com
+183,Vaishnavi Shah,Female,B.A.,English,4,Delhi,Customer Support,vaishnavi.shah@rediffmail.com
+184,Shruti Menon,Female,B.E.,Electronics and Telecommunication Engineering,9,Bengaluru,Cybersecurity & Networking,shruti.menon@gmail.com
+185,Trisha Menon,Female,B.E.,Mechanical Engineering,5,Pune,Robotics & Mechatronics,trisha.menon@yahoo.in
+186,Prerna Chopra,Female,B.Tech,Production Engineering,3,Gurugram,Manufacturing & Production,prerna.chopra@gmail.com
+187,Anirudh Pillai,Male,MBA,Marketing,10,Delhi,Digital Marketing,anirudh.pillai@yahoo.in
+188,Vinay Gowda,Male,M.Com,Finance,12,Delhi,Financial Analysis,vinay.gowda@yahoo.in
+189,Charu Pawar,Female,B.Tech,Production Engineering,3,Jaipur,Manufacturing & Production,charu.pawar@rediffmail.com
+190,Deepika Reddy,Female,B.Tech,Electrical Engineering,4,Delhi,Electrical Systems,deepika.reddy@gmail.com
+191,Farhan Iyer,Male,M.A.,Psychology,3,Hyderabad,Human Resources,farhan.iyer@gmail.com
+192,Parth Deshmukh,Male,B.E.,Electronics and Telecommunication Engineering,9,Chandigarh,Cybersecurity & Networking,parth.deshmukh@yahoo.in
+193,Tejas Gupta,Male,MBA,Business Analytics,1,Aurangabad,Business Analysis,tejas.gupta@outlook.com
+194,Tanvi Shah,Female,B.E.,Industrial Engineering,2,Nashik,Manufacturing & Production,tanvi.shah@gmail.com
+195,Mayank Rathore,Male,B.Tech,Information Technology,7,Mumbai,Business Intelligence,mayank.rathore@gmail.com
+196,Tejas Mukherjee,Male,B.E.,Mechanical Engineering,9,Pune,Mechanical Design & CAD,tejas.mukherjee@outlook.com
+197,Mohit Pereira,Male,MBA,Marketing,8,Mumbai,Digital Marketing,mohit.pereira@gmail.com
+198,Kunal Bhatia,Male,B.E.,Mechanical Engineering,14,Chennai,Mechanical Design & CAD,kunal.bhatia@outlook.com
+199,Harini Solanki,Female,B.Sc.,Biotechnology,4,Bengaluru,Research & Analytics,harini.solanki@outlook.com
+200,Radhika Saxena,Female,B.E.,Computer Engineering,8,Delhi,Cybersecurity & Networking,radhika.saxena@outlook.com
+201,Archana Thakur,Female,B.E.,Mechanical Engineering,2,Coimbatore,Manufacturing & Production,archana.thakur@gmail.com
+202,Prerna Hegde,Female,M.Com,Finance,11,Pune,Financial Analysis,prerna.hegde@gmail.com
+203,Prasad Nair,Male,M.Tech,Embedded Systems,3,Bhopal,Electronics & Embedded,prasad.nair@gmail.com
+204,Rahul Bose,Male,MCA,Computer Applications,2,Mumbai,Software Development,rahul.bose@gmail.com
+205,Arvind Pillai,Male,MBA,Marketing,4,Bengaluru,Brand & Market Research,arvind.pillai@gmail.com
+206,Revathi Banerjee,Female,MBA,Marketing,10,Pune,Project & Product Management,revathi.banerjee@yahoo.in
+207,Payal Ghosh,Female,B.Tech,Production Engineering,4,Coimbatore,Manufacturing & Production,payal.ghosh@outlook.com
+208,Sowmya Naik,Female,B.E.,Mechanical Engineering,6,Bengaluru,Manufacturing & Production,sowmya.naik@yahoo.in
+209,Fatima Dubey,Female,B.Sc.,Biotechnology,5,Mumbai,Research & Analytics,fatima.dubey@gmail.com
+210,Rajesh Pandey,Male,M.Com,Finance,10,Delhi,Financial Analysis,rajesh.pandey@gmail.com
+211,Sachin Nair,Male,B.E.,Electronics Engineering,4,Bengaluru,Electronics & Embedded,sachin.nair@outlook.com
+212,Jayesh Raman,Male,MCA,Computer Applications,6,Aurangabad,Data Science & AI,jayesh.raman@rediffmail.com
+213,Varun Sandhu,Male,B.Tech,Production Engineering,3,Bengaluru,Manufacturing & Production,varun.sandhu@gmail.com
+214,Ishaan Naidu,Male,LL.M.,Corporate Law,3,Aurangabad,Legal,ishaan.naidu@outlook.com
+215,Imran Shah,Male,B.Sc.,Statistics,4,Pune,Data Analytics,imran.shah@gmail.com
+216,Kavya Sheikh,Female,BBA,Human Resource Management,7,Pune,Talent Acquisition,kavya.sheikh@yahoo.in
+217,Deepika More,Female,M.Sc.,Data Science,8,Delhi,Data Science & AI,deepika.more@gmail.com
+218,Harsh Pillai,Male,MBA,Business Analytics,6,Ahmedabad,Data Analytics,harsh.pillai@gmail.com
+219,Yamini Nayak,Female,B.Tech,Computer Science and Engineering,3,Delhi,Software Development,yamini.nayak@gmail.com
+220,Abhishek Pillai,Male,B.Tech,Information Technology,3,Noida,Software Development,abhishek.pillai@gmail.com
+221,Imran Agarwal,Male,M.Tech,Manufacturing Engineering,6,Bengaluru,Manufacturing & Production,imran.agarwal@outlook.com
+222,Kavya Subramanian,Female,BBA,General Management,0,Aurangabad,Customer Support,kavya.subramanian@gmail.com
+223,Diya Chatterjee,Female,B.E.,Electrical Engineering,9,Kolkata,Electrical Systems,diya.chatterjee@gmail.com
+224,Harsh Venkatesh,Male,B.Tech,Production Engineering,5,Hyderabad,Manufacturing & Production,harsh.venkatesh@gmail.com
+225,Vikram Iyengar,Male,BBA,Marketing,6,Mumbai,Digital Marketing,vikram.iyengar@yahoo.in
+226,Sanjay Rathore,Male,BBA,Marketing,8,Chennai,Digital Marketing,sanjay.rathore@yahoo.in
+227,Devendra More,Male,B.E.,Electronics and Telecommunication Engineering,6,Mumbai,Cybersecurity & Networking,devendra.more@yahoo.in
+228,Anjali Ghosh,Female,B.E.,Automobile Engineering,0,Mumbai,Automotive Engineering,anjali.ghosh@outlook.com
+229,Kunal Kulkarni,Male,MBA,Operations Management,6,Vadodara,Operations & Supply Chain,kunal.kulkarni@yahoo.in
+230,Ishaan Dubey,Male,M.Tech,Manufacturing Engineering,3,Mumbai,Manufacturing & Production,ishaan.dubey@gmail.com
+231,Imran Sharma,Male,MBA,Marketing,8,Hyderabad,Digital Marketing,imran.sharma@outlook.com
+232,Arvind Das,Male,B.Tech,Computer Science and Engineering,5,Hyderabad,Software Development,arvind.das@gmail.com
+233,Anirudh Bhatia,Male,M.Tech,Cyber Security,6,Pune,Cybersecurity & Networking,anirudh.bhatia@yahoo.in
+234,Riya Banerjee,Female,M.Sc.,Data Science,8,Bengaluru,Data Science & AI,riya.banerjee@gmail.com
+235,Payal Joshi,Female,MBA,Finance,2,Pune,Financial Analysis,payal.joshi@gmail.com
+236,Mohit Srivastava,Male,B.Tech,Cyber Security,7,Vadodara,Cybersecurity & Networking,mohit.srivastava@gmail.com
+237,Mrunal Pereira,Female,B.E.,Mechanical Engineering,9,Bhopal,Mechanical Design & CAD,mrunal.pereira@yahoo.in
+238,Nisha Das,Female,B.E.,Mechanical Engineering,1,Noida,Manufacturing & Production,nisha.das@yahoo.in
+239,Vinay Sharma,Male,MCA,Computer Applications,10,Ahmedabad,Cybersecurity & Networking,vinay.sharma@yahoo.in
+240,Trisha Patel,Female,B.Tech,Electrical Engineering,3,Noida,Instrumentation & Automation,trisha.patel@gmail.com
+241,Lakshmi Menon,Female,B.A.,Psychology,3,Pune,Talent Acquisition,lakshmi.menon@gmail.com
+242,Balaji Ansari,Male,B.E.,Electronics Engineering,14,Pune,Electronics & Embedded,balaji.ansari@yahoo.in
+243,Sanjay Das,Male,MCA,Computer Applications,1,Mumbai,Business Analysis,sanjay.das@yahoo.in
+244,Mohit Bose,Male,MBA,Finance,3,Gurugram,Financial Analysis,mohit.bose@outlook.com
+245,Tejas Kapoor,Male,MBA,Finance,10,Indore,Financial Analysis,tejas.kapoor@yahoo.in
+246,Vikram Deshmukh,Male,B.E.,Information Technology,6,Pune,Cloud & DevOps,vikram.deshmukh@rediffmail.com
+247,Rutuja Subramanian,Female,B.Tech,Computer Science and Engineering,2,Pune,Data Science & AI,rutuja.subramanian@outlook.com
+248,Kunal Pandey,Male,B.E.,Electrical Engineering,6,Pune,Electrical Systems,kunal.pandey@gmail.com
+249,Ananya Sundaram,Female,B.Tech,Mechanical Engineering,1,Chennai,Manufacturing & Production,ananya.sundaram@yahoo.in
+250,Isha Venkatesh,Female,B.Com,Commerce,3,Ahmedabad,Customer Support,isha.venkatesh@gmail.com
+251,Diya Rao,Female,PGDM,Human Resources,1,Mumbai,Human Resources,diya.rao@rediffmail.com
+252,Pallavi Hegde,Female,MBA,Business Management,1,Bengaluru,Sales & Business Development,pallavi.hegde@gmail.com
+253,Tejas Chowdhury,Male,B.A.,Mass Communication,6,Mumbai,Digital Marketing,tejas.chowdhury@gmail.com
+254,Lokesh Srivastava,Male,B.E.,Electronics Engineering,0,Bengaluru,Electronics & Embedded,lokesh.srivastava@gmail.com
+255,Chaitra Iyengar,Female,B.Sc.,Computer Science,6,Delhi,Customer Support,chaitra.iyengar@gmail.com
+256,Nitin Naidu,Male,MBA,Marketing,10,Bengaluru,Project & Product Management,nitin.naidu@gmail.com
+257,Isha Fernandes,Female,B.E.,Automobile Engineering,0,Noida,Automotive Engineering,isha.fernandes@yahoo.in
+258,Gurleen Desai,Female,M.A.,Psychology,8,Mumbai,Human Resources,gurleen.desai@gmail.com
+259,Akash Deshmukh,Male,B.E.,Mechanical Engineering,2,Hyderabad,Quality & Maintenance,akash.deshmukh@gmail.com
+260,Vinay Pillai,Male,M.Tech,Automotive Engineering,1,Ahmedabad,Automotive Engineering,vinay.pillai@outlook.com
+261,Omkar Mahajan,Male,B.E.,Electrical Engineering,9,Chennai,Electrical Systems,omkar.mahajan@yahoo.in
+262,Mayank Chopra,Male,CA,Chartered Accountancy,6,Bhopal,Accounting & Taxation,mayank.chopra@outlook.com
+263,Lavanya Gill,Female,M.Tech,Embedded Systems,3,Delhi,Electronics & Embedded,lavanya.gill@outlook.com
+264,Prerna Das,Female,BBA,Banking and Finance,7,Hyderabad,Banking & Credit Risk,prerna.das@outlook.com
+265,Sowmya Kapoor,Female,BCA,Computer Applications,4,Mumbai,Digital Marketing,sowmya.kapoor@gmail.com
+266,Yash Tiwari,Male,B.Tech,Computer Science and Engineering,1,Mumbai,Data Analytics,yash.tiwari@outlook.com
+267,Omkar Shinde,Male,BBA,Human Resource Management,2,Gurugram,Talent Acquisition,omkar.shinde@gmail.com
+268,Pooja Yadav,Female,MBA,Business Analytics,4,Nagpur,Business Analysis,pooja.yadav@outlook.com
+269,Fatima Rathore,Female,B.Tech,Production Engineering,0,Bengaluru,Manufacturing & Production,fatima.rathore@outlook.com
+270,Jayesh Pandey,Male,B.Tech,Computer Science and Engineering,5,Chennai,Cybersecurity & Networking,jayesh.pandey@gmail.com
+271,Bhavna Sheikh,Female,B.Tech,Mechanical Engineering,9,Bengaluru,Mechanical Design & CAD,bhavna.sheikh@gmail.com
+272,Karthik Sandhu,Male,B.Tech,Industrial Engineering,2,Jaipur,Quality & Maintenance,karthik.sandhu@gmail.com
+273,Farhan Agarwal,Male,B.Tech,Production Engineering,3,Bengaluru,Manufacturing & Production,farhan.agarwal@gmail.com
+274,Harini Krishnan,Female,B.Tech,Cyber Security,8,Ahmedabad,Cybersecurity & Networking,harini.krishnan@gmail.com
+275,Madhuri Ansari,Female,B.Com,Accounting and Auditing,9,Kochi,Audit & Assurance,madhuri.ansari@rediffmail.com
+276,Anjali Bhatia,Female,CA,Chartered Accountancy,4,Mumbai,Accounting & Taxation,anjali.bhatia@gmail.com
+277,Pooja Chowdhury,Female,B.Tech,Computer Science and Engineering,4,Kolkata,Software Development,pooja.chowdhury@gmail.com
+278,Lavanya Patil,Female,M.Com,Accountancy,8,Ahmedabad,Accounting & Taxation,lavanya.patil@gmail.com
+279,Hemant Pawar,Male,MBA,Operations Management,13,Mumbai,Project & Product Management,hemant.pawar@outlook.com
+280,Anirudh Patel,Male,B.E.,Industrial Engineering,4,Mumbai,Manufacturing & Production,anirudh.patel@gmail.com
+281,Ganesh Gupta,Male,BBA,Finance,12,Ahmedabad,Financial Analysis,ganesh.gupta@yahoo.in
+282,Sowmya Patel,Female,B.Tech,Computer Science and Engineering,2,Delhi,Business Analysis,sowmya.patel@gmail.com
+283,Aarav Sheikh,Male,B.Com,Banking and Insurance,5,Delhi,Banking & Credit Risk,aarav.sheikh@yahoo.in
+284,Ayesha Iyer,Female,MCA,Computer Applications,0,Pune,Software Development,ayesha.iyer@gmail.com
+285,Omkar Bose,Male,B.A.,Psychology,8,Gurugram,Talent Acquisition,omkar.bose@gmail.com
+286,Anjali Iyengar,Female,B.Tech,Production Engineering,6,Pune,Manufacturing & Production,anjali.iyengar@gmail.com
+287,Vidya Reddy,Female,M.Tech,Cyber Security,4,Chennai,Cybersecurity & Networking,vidya.reddy@gmail.com
+288,Rakesh Verma,Male,B.Com,Accounting and Finance,4,Mumbai,Accounting & Taxation,rakesh.verma@outlook.com
+289,Dhruv Pawar,Male,B.Com,Banking and Insurance,5,Jaipur,Banking & Credit Risk,dhruv.pawar@gmail.com
+290,Sakshi Raman,Female,B.Tech,Computer Science and Engineering,5,Nashik,Software Development,sakshi.raman@gmail.com
+291,Simran Gowda,Female,M.Tech,Manufacturing Engineering,5,Pune,Manufacturing & Production,simran.gowda@yahoo.in
+292,Swati Ghosh,Female,B.Tech,Computer Science and Engineering,3,Ahmedabad,Software Development,swati.ghosh@gmail.com
+293,Ganesh Iyer,Male,M.Tech,Manufacturing Engineering,1,Chennai,Manufacturing & Production,ganesh.iyer@yahoo.in
+294,Vivaan Mukherjee,Male,B.Com,Finance,0,Pune,Financial Analysis,vivaan.mukherjee@gmail.com
+295,Kunal Hegde,Male,MCA,Computer Applications,3,Chennai,Database & SQL,kunal.hegde@gmail.com
+296,Rakesh Arora,Male,MBA,Marketing,0,Coimbatore,Sales & Business Development,rakesh.arora@gmail.com
+297,Prerna Menon,Female,B.Tech,Computer Science and Engineering,1,Delhi,Business Analysis,prerna.menon@yahoo.in
+298,Prerna Bose,Female,MBA,Banking and Finance,2,Coimbatore,Banking & Credit Risk,prerna.bose@outlook.com
+299,Chetan More,Male,BBA,Logistics and Supply Chain,6,Jaipur,Operations & Supply Chain,chetan.more@gmail.com
+300,Abhishek Deshmukh,Male,B.Sc.,Biotechnology,4,Vadodara,Research & Analytics,abhishek.deshmukh@outlook.com
+301,Namrata Mehta,Female,MCA,Computer Applications,3,Pune,Software Development,namrata.mehta@outlook.com
+302,Mrunal Kaur,Female,MBA,Marketing,10,Hyderabad,Project & Product Management,mrunal.kaur@gmail.com
+303,Harini Chopra,Female,MBA,Finance,7,Delhi,Financial Analysis,harini.chopra@gmail.com
+304,Ananya Verma,Female,M.Tech,Manufacturing Engineering,4,Chennai,Manufacturing & Production,ananya.verma@rediffmail.com
+305,Kishore Bhatt,Male,MBA,Marketing,1,Pune,Sales & Business Development,kishore.bhatt@outlook.com
+306,Sachin Jadhav,Male,B.E.,Electronics and Telecommunication Engineering,3,Noida,Electronics & Embedded,sachin.jadhav@gmail.com
+307,Chaitra Kumar,Female,MBA,Marketing,11,Bhopal,Project & Product Management,chaitra.kumar@outlook.com
+308,Madhuri Banerjee,Female,B.Tech,Industrial Engineering,0,Aurangabad,Quality & Maintenance,madhuri.banerjee@rediffmail.com
+309,Swati Patel,Female,BCA,Computer Applications,1,Indore,Customer Support,swati.patel@gmail.com
+310,Anirudh Khanna,Male,B.A. LL.B.,Law,1,Pune,Legal,anirudh.khanna@gmail.com
+311,Ramesh Menon,Male,M.Sc.,Statistics,5,Hyderabad,Banking & Credit Risk,ramesh.menon@gmail.com
+312,Imran Reddy,Male,B.Tech,Computer Science and Engineering,0,Jaipur,Business Analysis,imran.reddy@gmail.com
+313,Dhruv Saxena,Male,BBA,Finance,10,Pune,Financial Analysis,dhruv.saxena@yahoo.in
+314,Revathi Kulkarni,Female,B.Tech,Computer Science and Engineering,2,Coimbatore,Data Analytics,revathi.kulkarni@outlook.com
+315,Vivaan Naik,Male,BBA,Logistics and Supply Chain,0,Pune,Operations & Supply Chain,vivaan.naik@gmail.com
+316,Rutuja Pandey,Female,B.Tech,Production Engineering,3,Bengaluru,Manufacturing & Production,rutuja.pandey@outlook.com
+317,Nisha Jadhav,Female,B.E.,Information Technology,9,Delhi,Cloud & DevOps,nisha.jadhav@gmail.com
+318,Imran Khan,Male,M.Tech,Thermal Engineering,3,Pune,Thermal & HVAC,imran.khan@gmail.com
+319,Uma Solanki,Female,MBA,Banking and Finance,2,Bhopal,Banking & Credit Risk,uma.solanki@outlook.com
+320,Uma Gowda,Female,MBA,Supply Chain Management,5,Mumbai,Operations & Supply Chain,uma.gowda@gmail.com
+321,Lakshmi Chowdhury,Female,MBA,Human Resource Management,4,Aurangabad,Human Resources,lakshmi.chowdhury@yahoo.in
+322,Kritika Pawar,Female,M.Tech,Manufacturing Engineering,8,Delhi,Manufacturing & Production,kritika.pawar@outlook.com
+323,Kishore Shetty,Male,MBA,Operations Management,4,Pune,Operations & Supply Chain,kishore.shetty@gmail.com
+324,Ayesha Fernandes,Female,BCA,Computer Applications,4,Hyderabad,Digital Marketing,ayesha.fernandes@yahoo.in
+325,Aadhya Banerjee,Female,BBA,General Management,0,Hyderabad,Business Analysis,aadhya.banerjee@gmail.com
+326,Mayank Thakur,Male,BCA,Computer Applications,4,Delhi,Software Development,mayank.thakur@gmail.com
+327,Lokesh Subramanian,Male,B.A.,English,3,Nashik,Customer Support,lokesh.subramanian@gmail.com
+328,Ayesha Pillai,Female,BBA,General Management,0,Gurugram,Business Analysis,ayesha.pillai@outlook.com
+329,Mrunal Sheikh,Female,B.Tech,Computer Science and Engineering,7,Kolkata,Cybersecurity & Networking,mrunal.sheikh@gmail.com
+330,Kavya Ansari,Female,B.E.,Industrial Engineering,3,Jaipur,Manufacturing & Production,kavya.ansari@gmail.com
+331,Komal Nayak,Female,B.A.,Mass Communication,5,Mumbai,Digital Marketing,komal.nayak@gmail.com
+332,Jayesh Subramanian,Male,B.Tech,Computer Science and Engineering,2,Pune,Software Development,jayesh.subramanian@gmail.com
+333,Namrata Gupta,Female,MBA,Supply Chain Management,2,Pune,Operations & Supply Chain,namrata.gupta@gmail.com
+334,Chetan Naik,Male,MBA,Finance,5,Ahmedabad,Banking & Credit Risk,chetan.naik@gmail.com
+335,Rajesh Sharma,Male,B.E.,Industrial Engineering,4,Nagpur,Manufacturing & Production,rajesh.sharma@gmail.com
+336,Ritesh Jain,Male,B.E.,Mechanical Engineering,0,Bhopal,Quality & Maintenance,ritesh.jain@outlook.com
+337,Lakshmi Fernandes,Female,B.A.,Psychology,3,Bengaluru,Talent Acquisition,lakshmi.fernandes@gmail.com
+338,Sandeep Kaur,Male,BBA,General Management,1,Pune,Customer Support,sandeep.kaur@gmail.com
+339,Shubham Mahajan,Male,B.Tech,Electrical Engineering,9,Hyderabad,Electrical Systems,shubham.mahajan@yahoo.in
+340,Bhumika Sharma,Female,MCA,Computer Applications,0,Hyderabad,Business Analysis,bhumika.sharma@gmail.com
+341,Jayesh Yadav,Male,PGDM,Human Resources,4,Pune,Human Resources,jayesh.yadav@yahoo.in
+342,Anirudh Bhat,Male,B.Tech,Computer Science and Engineering,8,Aurangabad,Project & Product Management,anirudh.bhat@gmail.com
+343,Pranav Pereira,Male,B.Sc.,Biotechnology,2,Chennai,Research & Analytics,pranav.pereira@rediffmail.com
+344,Ayesha Sharma,Female,B.A. LL.B.,Law,1,Gurugram,Legal,ayesha.sharma@gmail.com
+345,Vivaan Bhat,Male,MCA,Computer Applications,8,Aurangabad,Cybersecurity & Networking,vivaan.bhat@yahoo.in
+346,Gaurav Pandey,Male,MBA,Human Resource Management,8,Pune,Talent Acquisition,gaurav.pandey@outlook.com
+347,Shruti Thakur,Female,MBA,Business Analytics,5,Bengaluru,Business Intelligence,shruti.thakur@outlook.com
+348,Uma Venkatesh,Female,BBA,General Management,0,Bengaluru,Sales & Business Development,uma.venkatesh@outlook.com
+349,Mahesh Shah,Male,MBA,Banking and Finance,4,Vadodara,Banking & Credit Risk,mahesh.shah@yahoo.in
+350,Varun Deshmukh,Male,MBA,Operations Management,12,Pune,Project & Product Management,varun.deshmukh@outlook.com
+351,Pranav Khanna,Male,MCA,Computer Applications,4,Pune,Data Analytics,pranav.khanna@gmail.com
+352,Anjali Saxena,Female,B.Com,Commerce,0,Delhi,Sales & Business Development,anjali.saxena@yahoo.in
+353,Omkar Gaikwad,Male,M.A.,Economics,8,Mumbai,Brand & Market Research,omkar.gaikwad@yahoo.in
+354,Ramesh Bhatia,Male,B.E.,Mechanical Engineering,0,Bengaluru,Manufacturing & Production,ramesh.bhatia@yahoo.in
+355,Mohit Banerjee,Male,B.E.,Industrial Engineering,4,Indore,Manufacturing & Production,mohit.banerjee@gmail.com
+356,Tanya Subramanian,Female,MCA,Computer Applications,6,Chennai,Cybersecurity & Networking,tanya.subramanian@gmail.com
+357,Ishaan Chauhan,Male,MCA,Computer Applications,1,Kolkata,Business Analysis,ishaan.chauhan@yahoo.in
+358,Harini Deshmukh,Female,M.Tech,Embedded Systems,5,Delhi,Electronics & Embedded,harini.deshmukh@gmail.com
+359,Priya Pereira,Female,MBA,Human Resource Management,0,Nashik,Talent Acquisition,priya.pereira@gmail.com
+360,Imran Joshi,Male,B.Tech,Computer Science and Engineering,7,Bengaluru,Cybersecurity & Networking,imran.joshi@rediffmail.com
+361,Ritesh Kulkarni,Male,MCA,Computer Applications,5,Delhi,Business Intelligence,ritesh.kulkarni@gmail.com
+362,Neha Mukherjee,Female,B.A. LL.B.,Law,8,Delhi,Legal,neha.mukherjee@gmail.com
+363,Ananya Thakur,Female,B.E.,Mechanical Engineering,5,Nagpur,Manufacturing & Production,ananya.thakur@gmail.com
+364,Vikram Sen,Male,B.Tech,Mechanical Engineering,0,Bengaluru,Manufacturing & Production,vikram.sen@gmail.com
+365,Abhishek Ansari,Male,MBA,Marketing,4,Mumbai,Brand & Market Research,abhishek.ansari@gmail.com
+366,Devendra Gupta,Male,B.Com,Banking and Insurance,0,Pune,Banking & Credit Risk,devendra.gupta@gmail.com
+367,Tanvi Bose,Female,LL.B.,Law,1,Hyderabad,Legal,tanvi.bose@yahoo.in
+368,Vinay Agarwal,Male,M.Sc.,Data Science,3,Delhi,Data Analytics,vinay.agarwal@gmail.com
+369,Diya Ghosh,Female,MBA,Operations Management,1,Nagpur,Operations & Supply Chain,diya.ghosh@outlook.com
+370,Zoya Chopra,Female,MBA,Operations Management,0,Bengaluru,Operations & Supply Chain,zoya.chopra@gmail.com
+371,Harini Chowdhury,Female,B.Tech,Mechanical Engineering,11,Noida,Manufacturing & Production,harini.chowdhury@gmail.com
+372,Nitin Mehta,Male,B.Tech,Electrical Engineering,3,Hyderabad,Electrical Systems,nitin.mehta@gmail.com
+373,Kishore Malhotra,Male,BBA,Marketing,2,Hyderabad,Digital Marketing,kishore.malhotra@gmail.com
+374,Revathi Trivedi,Female,MBA,Human Resource Management,0,Ahmedabad,Human Resources,revathi.trivedi@rediffmail.com
+375,Yamini Trivedi,Female,BBA,Marketing,10,Delhi,Digital Marketing,yamini.trivedi@yahoo.in
+376,Akash Nayak,Male,BBA,Sales and Marketing,3,Hyderabad,Sales & Business Development,akash.nayak@gmail.com
+377,Bhavna Joshi,Female,B.Sc.,Computer Science,4,Hyderabad,Software Development,bhavna.joshi@rediffmail.com
+378,Sanjay Trivedi,Male,MBA,Business Analytics,1,Chennai,Business Analysis,sanjay.trivedi@outlook.com
+379,Aadhya Bhosale,Female,B.Tech,Information Technology,2,Coimbatore,Software Development,aadhya.bhosale@outlook.com
+380,Omkar Naik,Male,MCA,Computer Applications,18,Bengaluru,Project & Product Management,omkar.naik@rediffmail.com
+381,Farhan Sheikh,Male,B.E.,Mechanical Engineering,3,Gurugram,Quality & Maintenance,farhan.sheikh@gmail.com
+382,Harsh Banerjee,Male,MBA,Finance,11,Ahmedabad,Financial Analysis,harsh.banerjee@rediffmail.com
+383,Aadhya Krishnan,Female,B.E.,Instrumentation Engineering,5,Delhi,Instrumentation & Automation,aadhya.krishnan@yahoo.in
+384,Vivaan Sandhu,Male,B.E.,Production Engineering,4,Bengaluru,Quality & Maintenance,vivaan.sandhu@gmail.com
+385,Zubin Gaikwad,Male,BBA,Logistics and Supply Chain,6,Nagpur,Operations & Supply Chain,zubin.gaikwad@rediffmail.com
+386,Mohit Sheikh,Male,B.E.,Industrial Engineering,3,Bengaluru,Manufacturing & Production,mohit.sheikh@gmail.com
+387,Sonali Iyer,Female,M.Tech,Automotive Engineering,0,Hyderabad,Automotive Engineering,sonali.iyer@gmail.com
+388,Nisha Singh,Female,CA,Chartered Accountancy,1,Hyderabad,Accounting & Taxation,nisha.singh@gmail.com
+389,Sachin Khan,Male,M.Tech,Manufacturing Engineering,4,Pune,Manufacturing & Production,sachin.khan@yahoo.in
+390,Nisha Khan,Female,BCA,Computer Applications,4,Mumbai,Digital Marketing,nisha.khan@gmail.com
+391,Rajesh Agarwal,Male,MCA,Computer Applications,3,Pune,Business Intelligence,rajesh.agarwal@gmail.com
+392,Sonali Rathore,Female,B.A. LL.B.,Law,6,Hyderabad,Legal,sonali.rathore@yahoo.in
+393,Namrata Bhat,Female,B.E.,Electronics and Instrumentation,5,Pune,Instrumentation & Automation,namrata.bhat@gmail.com
+394,Isha Iyer,Female,M.Tech,Mechanical Engineering (Design),9,Nashik,Mechanical Design & CAD,isha.iyer@outlook.com
+395,Zubin Bhat,Male,M.Tech,Cyber Security,5,Noida,Cybersecurity & Networking,zubin.bhat@yahoo.in
+396,Fatima Chopra,Female,M.Sc.,Statistics,4,Mumbai,Research & Analytics,fatima.chopra@gmail.com
+397,Shruti Pandey,Female,BBA,General Management,3,Pune,Customer Support,shruti.pandey@outlook.com
+398,Pankaj Srivastava,Male,B.E.,Mechanical Engineering,3,Bhopal,Manufacturing & Production,pankaj.srivastava@gmail.com
+399,Payal Pillai,Female,MBA,Information Technology Management,0,Nashik,Business Analysis,payal.pillai@yahoo.in
+400,Nandini Pandey,Female,B.E.,Electronics and Telecommunication Engineering,3,Hyderabad,Electronics & Embedded,nandini.pandey@yahoo.in
+401,Vidya Khanna,Female,M.A.,Psychology,2,Mumbai,Human Resources,vidya.khanna@yahoo.in
+402,Mahesh Gowda,Male,MBA,Human Resource Management,3,Hyderabad,Talent Acquisition,mahesh.gowda@outlook.com
+403,Rohan Joshi,Male,BCA,Computer Applications,2,Bengaluru,Customer Support,rohan.joshi@outlook.com
+404,Chetan Kapoor,Male,MBA,Human Resource Management,7,Bengaluru,Talent Acquisition,chetan.kapoor@gmail.com
+405,Charu Deshmukh,Female,MBA,Information Technology Management,3,Vadodara,Business Analysis,charu.deshmukh@gmail.com
+406,Amit Banerjee,Male,BBA,Logistics and Supply Chain,2,Delhi,Operations & Supply Chain,amit.banerjee@rediffmail.com
+407,Nikhil Gowda,Male,M.Tech,VLSI Design,7,Nagpur,VLSI & PCB Design,nikhil.gowda@rediffmail.com
+408,Aishwarya Desai,Female,B.E.,Mechanical Engineering,0,Coimbatore,Quality & Maintenance,aishwarya.desai@gmail.com
+409,Meera Arora,Female,CA,Chartered Accountancy,6,Bengaluru,Accounting & Taxation,meera.arora@gmail.com
+410,Kritika Patil,Female,BBA,Human Resource Management,4,Kolkata,Talent Acquisition,kritika.patil@gmail.com
+411,Varun Kulkarni,Male,BCA,Computer Applications,5,Delhi,Software Development,varun.kulkarni@rediffmail.com
+412,Amit Gupta,Male,M.Tech,Control Systems,5,Noida,Instrumentation & Automation,amit.gupta@outlook.com
+413,Tanya Nayak,Female,B.E.,Mechanical Engineering,7,Pune,Mechanical Design & CAD,tanya.nayak@gmail.com
+414,Harini Srivastava,Female,B.Tech,Mechanical Engineering,10,Pune,Manufacturing & Production,harini.srivastava@rediffmail.com
+415,Tanvi Yadav,Female,MBA,Marketing,7,Bengaluru,Sales & Business Development,tanvi.yadav@gmail.com
+416,Arjun Jain,Male,BBA,Human Resource Management,1,Aurangabad,Human Resources,arjun.jain@gmail.com
+417,Arvind Shah,Male,M.Com,Accountancy,16,Nagpur,Audit & Assurance,arvind.shah@gmail.com
+418,Payal Chowdhury,Female,MBA,Human Resource Management,2,Kolkata,Talent Acquisition,payal.chowdhury@outlook.com
+419,Isha Malhotra,Female,MBA,Marketing,7,Ahmedabad,Digital Marketing,isha.malhotra@gmail.com
+420,Pallavi Pandey,Female,B.Com,Accounting and Finance,2,Chennai,Accounting & Taxation,pallavi.pandey@gmail.com
+421,Sneha Nair,Female,B.Tech,Electronics and Communication Engineering,4,Chennai,VLSI & PCB Design,sneha.nair@outlook.com
+422,Tejas Srivastava,Male,B.Com,Commerce,0,Nagpur,Sales & Business Development,tejas.srivastava@gmail.com
+423,Vidya Singh,Female,B.Tech,Computer Science and Engineering,5,Pune,Business Analysis,vidya.singh@gmail.com
+424,Bhavna Agarwal,Female,MBA,Human Resource Management,4,Delhi,Human Resources,bhavna.agarwal@rediffmail.com
+425,Tanvi Bhatia,Female,BBA,Sales and Marketing,3,Nashik,Sales & Business Development,tanvi.bhatia@gmail.com
+426,Amit Naik,Male,BCA,Computer Applications,5,Pune,Database & SQL,amit.naik@outlook.com
+427,Kishore Kapoor,Male,MBA,Banking and Finance,6,Bengaluru,Banking & Credit Risk,kishore.kapoor@gmail.com
+428,Omkar Tiwari,Male,MBA,Marketing,5,Jaipur,Brand & Market Research,omkar.tiwari@gmail.com
+429,Aditya Chatterjee,Male,BBA,Finance,7,Delhi,Accounting & Taxation,aditya.chatterjee@gmail.com
+430,Prerna Patel,Female,B.Com,Accounting and Finance,4,Mumbai,Accounting & Taxation,prerna.patel@outlook.com
+431,Rajesh Gupta,Male,MCA,Computer Applications,3,Bengaluru,Software Development,rajesh.gupta@gmail.com
+432,Tanvi Mukherjee,Female,B.Tech,Computer Science and Engineering,3,Nashik,Software Development,tanvi.mukherjee@outlook.com
+433,Rohan Banerjee,Male,B.E.,Instrumentation Engineering,5,Bengaluru,Instrumentation & Automation,rohan.banerjee@gmail.com
+434,Manish Singh,Male,B.Tech,Information Technology,0,Delhi,Software Development,manish.singh@gmail.com
+435,Tanvi Qureshi,Female,M.Sc.,Statistics,4,Hyderabad,Banking & Credit Risk,tanvi.qureshi@rediffmail.com
+436,Gurleen Banerjee,Female,BBA,Marketing,5,Nagpur,Digital Marketing,gurleen.banerjee@outlook.com
+437,Trisha Nayak,Female,BBA,General Management,1,Bengaluru,Business Analysis,trisha.nayak@gmail.com
+438,Prerna Sandhu,Female,MBA,Marketing,5,Bengaluru,Brand & Market Research,prerna.sandhu@gmail.com
+439,Shubham Mishra,Male,MBA,Human Resource Management,8,Bengaluru,Talent Acquisition,shubham.mishra@outlook.com
+440,Sachin Sandhu,Male,MCA,Computer Applications,8,Mumbai,Cloud & DevOps,sachin.sandhu@yahoo.in
+441,Bhavna Yadav,Female,MCA,Computer Applications,4,Chennai,Business Analysis,bhavna.yadav@gmail.com
+442,Ayesha Krishnan,Female,MCA,Computer Applications,6,Pune,Database & SQL,ayesha.krishnan@gmail.com
+443,Gaurav Shetty,Male,MBA,Information Technology Management,4,Gurugram,Business Analysis,gaurav.shetty@gmail.com
+444,Nitin Chauhan,Male,LL.B.,Law,1,Delhi,Legal,nitin.chauhan@gmail.com
+445,Ananya Shetty,Female,B.E.,Mechanical Engineering,4,Mumbai,Manufacturing & Production,ananya.shetty@gmail.com
+446,Ankit Iyer,Male,MCA,Computer Applications,1,Jaipur,Data Analytics,ankit.iyer@gmail.com
+447,Swati Verma,Female,MBA,Banking and Finance,0,Chennai,Banking & Credit Risk,swati.verma@outlook.com
+448,Yash Reddy,Male,B.Tech,Mechanical Engineering,4,Nagpur,Manufacturing & Production,yash.reddy@gmail.com
+449,Varun Srivastava,Male,MBA,Marketing,5,Mumbai,Digital Marketing,varun.srivastava@gmail.com
+450,Harini Reddy,Female,BBA,Marketing,7,Delhi,Digital Marketing,harini.reddy@gmail.com
+451,Anjali Bhatt,Female,B.E.,Mechanical Engineering,0,Coimbatore,Quality & Maintenance,anjali.bhatt@gmail.com
+452,Kavya Jadhav,Female,B.E.,Computer Engineering,4,Mumbai,Database & SQL,kavya.jadhav@gmail.com
+453,Ishaan Mukherjee,Male,BBA,General Management,8,Mumbai,Sales & Business Development,ishaan.mukherjee@gmail.com
+454,Sandeep Naik,Male,BCA,Computer Applications,5,Delhi,Business Intelligence,sandeep.naik@rediffmail.com
+455,Anirudh Chauhan,Male,MBA,Finance,3,Chandigarh,Financial Analysis,anirudh.chauhan@gmail.com
+456,Bhumika Gowda,Female,B.E.,Mechanical Engineering,2,Bengaluru,Manufacturing & Production,bhumika.gowda@outlook.com
+457,Vijay Patil,Male,MCA,Computer Applications,6,Nashik,Software Development,vijay.patil@yahoo.in
+458,Karthik Patel,Male,M.Tech,Embedded Systems,0,Kolkata,Electronics & Embedded,karthik.patel@gmail.com
+459,Imran Patel,Male,BBA,Sales and Marketing,11,Hyderabad,Sales & Business Development,imran.patel@gmail.com
+460,Yamini Yadav,Female,MBA,Business Analytics,3,Bengaluru,Data Analytics,yamini.yadav@gmail.com
+461,Rakesh Ghosh,Male,MBA,Marketing,1,Mumbai,Sales & Business Development,rakesh.ghosh@gmail.com
+462,Rahul Qureshi,Male,B.E.,Automobile Engineering,0,Kolkata,Automotive Engineering,rahul.qureshi@rediffmail.com
+463,Fatima Shetty,Female,MBA,Finance,7,Bengaluru,Financial Analysis,fatima.shetty@gmail.com
+464,Nandini Kaur,Female,MBA,Marketing,9,Delhi,Digital Marketing,nandini.kaur@outlook.com
+465,Yash Verma,Male,B.Tech,Robotics and Automation,6,Bengaluru,Robotics & Mechatronics,yash.verma@gmail.com
+466,Simran Shah,Female,CA,Chartered Accountancy,18,Hyderabad,Audit & Assurance,simran.shah@gmail.com
+467,Karthik Gupta,Male,PGDM,Human Resources,9,Mumbai,Human Resources,karthik.gupta@outlook.com
+468,Arvind Chopra,Male,B.E.,Mechanical Engineering,6,Hyderabad,Mechanical Design & CAD,arvind.chopra@gmail.com
+469,Revathi Gupta,Female,MBA,Operations Management,4,Mumbai,Operations & Supply Chain,revathi.gupta@gmail.com
+470,Shubham Patel,Male,MBA,Finance,13,Pune,Financial Analysis,shubham.patel@gmail.com
+471,Priya Srivastava,Female,B.Com,Commerce,5,Nashik,Talent Acquisition,priya.srivastava@gmail.com
+472,Lakshmi Malhotra,Female,M.Tech,Automotive Engineering,0,Gurugram,Automotive Engineering,lakshmi.malhotra@outlook.com
+473,Pallavi Pillai,Female,B.E.,Mechanical Engineering,3,Mumbai,Manufacturing & Production,pallavi.pillai@outlook.com
+474,Mahesh Agarwal,Male,MCA,Computer Applications,4,Chennai,Software Development,mahesh.agarwal@outlook.com
+475,Hemant Kumar,Male,B.Tech,Production Engineering,3,Jaipur,Manufacturing & Production,hemant.kumar@yahoo.in
+476,Dhanashree Nair,Female,BBA,Logistics and Supply Chain,7,Delhi,Operations & Supply Chain,dhanashree.nair@gmail.com
+477,Vivaan Pereira,Male,B.A. LL.B.,Law,4,Kochi,Legal,vivaan.pereira@gmail.com
+478,Yamini Reddy,Female,BCA,Computer Applications,2,Mumbai,Digital Marketing,yamini.reddy@gmail.com
+479,Devendra Chowdhury,Male,BBA,Finance,11,Hyderabad,Financial Analysis,devendra.chowdhury@gmail.com
+480,Suresh Shetty,Male,B.Tech,Mechanical Engineering,11,Delhi,Manufacturing & Production,suresh.shetty@rediffmail.com
+481,Mayank Bhosale,Male,M.Tech,Robotics and Automation,5,Pune,Robotics & Mechatronics,mayank.bhosale@gmail.com
+482,Ritesh Desai,Male,B.Tech,Electronics and Communication Engineering,1,Mumbai,Electronics & Embedded,ritesh.desai@gmail.com
+483,Omkar Iyengar,Male,CA,Chartered Accountancy,5,Delhi,Accounting & Taxation,omkar.iyengar@outlook.com
+484,Jyoti Pillai,Female,B.Com,Accounting and Finance,1,Kolkata,Accounting & Taxation,jyoti.pillai@gmail.com
+485,Naveen Yadav,Male,B.Com,Commerce,4,Delhi,Sales & Business Development,naveen.yadav@gmail.com
+486,Vaishnavi Rao,Female,B.Tech,Information Technology,4,Mumbai,Business Intelligence,vaishnavi.rao@yahoo.in
+487,Nandini Kulkarni,Female,B.E.,Information Technology,3,Jaipur,Cloud & DevOps,nandini.kulkarni@gmail.com
+488,Chetan Rathore,Male,MBA,Finance,10,Chennai,Financial Analysis,chetan.rathore@yahoo.in
+489,Ananya Menon,Female,B.Tech,Mechatronics,2,Bengaluru,Robotics & Mechatronics,ananya.menon@gmail.com
+490,Bhavna Bhat,Female,BCA,Computer Applications,1,Kolkata,Customer Support,bhavna.bhat@yahoo.in
+491,Divya Shinde,Female,B.Sc.,Statistics,7,Pune,Data Analytics,divya.shinde@gmail.com
+492,Deepika Qureshi,Female,B.Tech,Automobile Engineering,1,Indore,Automotive Engineering,deepika.qureshi@outlook.com
+493,Vijay Gowda,Male,BBA,General Management,2,Gurugram,Customer Support,vijay.gowda@gmail.com
+494,Harsh Gill,Male,B.Tech,Computer Science and Engineering,7,Kolkata,Data Analytics,harsh.gill@gmail.com
+495,Amit Shetty,Male,MBA,Information Technology Management,1,Pune,Business Analysis,amit.shetty@gmail.com
+496,Nisha Arora,Female,B.E.,Mechanical Engineering,4,Bengaluru,Manufacturing & Production,nisha.arora@outlook.com
+497,Diya Gill,Female,B.Com,Finance,7,Chennai,Financial Analysis,diya.gill@gmail.com
+498,Harsh Menon,Male,B.Com,Finance,11,Bengaluru,Financial Analysis,harsh.menon@yahoo.in
+499,Varun Khan,Male,MBA,Finance,10,Mumbai,Financial Analysis,varun.khan@outlook.com
+500,Parth Sheikh,Male,B.A.,Psychology,6,Mumbai,Talent Acquisition,parth.sheikh@outlook.com

@@ -1,0 +1,121 @@
+job_id,company_id,job_title,department,job_location,employment_type,experience_min,experience_max,salary_min,salary_max,posted_date,job_status,openings
+1,9,Electrical Engineer,Electrical Engineering,Kolkata,Full-Time,4,7,500000,860000,2025-01-09,Filled,1
+2,16,Customer Support Executive,Customer Support,Gurugram,Full-Time,0,3,220000,390000,2025-01-13,Filled,6
+3,7,Manufacturing Engineer,Production & Manufacturing,Pune,Full-Time,0,3,360000,620000,2025-01-17,Closed,2
+4,25,HR Analyst,Human Resources,Vadodara,Full-Time,0,2,400000,620000,2025-01-22,Filled,2
+5,19,Tax Consultant,Finance & Accounts,Mumbai,Full-Time,5,10,660000,1420000,2025-02-14,Closed,3
+6,23,Procurement Executive Intern,Operations & Supply Chain,Jaipur,Internship,0,0,180000,216000,2025-02-14,Closed,2
+7,21,SEO Specialist,Marketing,Pune,Part-Time,0,3,160000,270000,2025-02-19,Filled,1
+8,21,HR Manager,Human Resources,Bengaluru,Full-Time,10,15,1730000,3730000,2025-02-20,Filled,1
+9,2,Data Scientist,Data & Analytics,Bengaluru,Full-Time,4,6,930000,1420000,2025-02-25,Filled,1
+10,14,Banking Operations Associate,Banking & Investment,Mumbai,Full-Time,0,3,300000,520000,2025-02-25,Closed,5
+11,15,Business Analyst,Business Analysis,Mumbai,Full-Time,1,4,570000,970000,2025-02-27,Filled,3
+12,25,Project Manager,Project & Product Management,Hyderabad,Full-Time,6,10,1270000,2450000,2025-03-03,Closed,2
+13,16,Operations Analyst,Operations & Supply Chain,Bengaluru,Full-Time,5,10,580000,1240000,2025-03-05,Closed,3
+14,26,Business Development Executive Intern,Sales,Mumbai,Internship,0,0,216000,336000,2025-03-10,Closed,5
+15,10,Technical Recruiter,Human Resources,Bengaluru,Full-Time,1,3,360000,550000,2025-03-14,Filled,1
+16,9,Instrumentation Engineer,Robotics & Automation,Chennai,Full-Time,4,7,540000,930000,2025-03-17,Filled,2
+17,25,Business Intelligence Developer,Data & Analytics,Vadodara,Full-Time,2,4,570000,880000,2025-03-17,Filled,1
+18,23,Social Media Manager,Marketing,Jaipur,Full-Time,5,9,610000,1170000,2025-03-20,Closed,2
+19,18,Business Development Executive Intern,Sales,Bengaluru,Internship,0,0,120000,180000,2025-03-24,Filled,4
+20,14,Credit Analyst,Risk & Credit,Bengaluru,Full-Time,2,4,540000,830000,2025-03-31,Filled,1
+21,26,Financial Planning Analyst,Finance & Accounts,Chennai,Contract,1,4,570000,980000,2025-04-03,Filled,1
+22,7,Automobile Engineer Intern,Automotive Engineering,Pune,Internship,0,0,180000,300000,2025-04-07,Filled,4
+23,24,Quality Engineer,Quality Control,Hyderabad,Contract,2,4,430000,660000,2025-04-07,Filled,1
+24,11,Quality Engineer,Quality Control,Kochi,Full-Time,0,3,310000,530000,2025-04-09,Closed,2
+25,30,Research Associate,Research,Mumbai,Full-Time,0,2,310000,470000,2025-04-14,Filled,1
+26,23,Brand Manager,Marketing,Bengaluru,Full-Time,8,12,1290000,2470000,2025-04-15,Filled,1
+27,25,Instrumentation Engineer,Robotics & Automation,Vadodara,Full-Time,3,5,440000,680000,2025-04-21,Filled,3
+28,12,CAD Engineer,Design Engineering,Mumbai,Full-Time,0,2,260000,400000,2025-04-28,Closed,1
+29,22,SEO Specialist,Marketing,Indore,Full-Time,2,6,380000,720000,2025-04-28,Closed,1
+30,30,Project Manager,Project & Product Management,Noida,Full-Time,7,11,1350000,2590000,2025-04-29,Filled,2
+31,15,Investment Banking Analyst,Banking & Investment,Mumbai,Full-Time,0,3,930000,1590000,2025-05-07,Filled,1
+32,6,Product Manager,Project & Product Management,Bengaluru,Full-Time,5,9,1380000,2660000,2025-05-12,Closed,2
+33,1,Accountant,Finance & Accounts,Pune,Full-Time,1,3,320000,490000,2025-05-15,Closed,2
+34,7,Supply Chain Analyst,Operations & Supply Chain,Pune,Full-Time,5,10,700000,1500000,2025-05-19,Closed,4
+35,28,Electronics Engineer,Electronics & Embedded,Pune,Full-Time,8,12,880000,1690000,2025-05-21,Filled,3
+36,14,Credit Analyst,Risk & Credit,Mumbai,Full-Time,4,7,720000,1230000,2025-05-26,Filled,1
+37,9,Robotics Engineer,Robotics & Automation,Chennai,Full-Time,2,5,550000,950000,2025-05-28,Closed,2
+38,23,Social Media Manager,Marketing,Gurugram,Full-Time,5,8,610000,1050000,2025-06-02,Paused,1
+39,7,Sales Manager,Sales,Gurugram,Full-Time,6,12,1170000,2820000,2025-06-09,Paused,2
+40,6,Full Stack Developer,Engineering,Bengaluru,Contract,0,1,550000,750000,2025-06-11,Closed,3
+41,14,Operations Analyst Intern,Operations & Supply Chain,Mumbai,Internship,0,0,144000,264000,2025-06-11,Filled,3
+42,20,Customer Support Executive,Customer Support,Coimbatore,Part-Time,0,3,100000,170000,2025-06-17,Paused,6
+43,3,Backend Developer,Engineering,Hyderabad,Full-Time,1,3,480000,730000,2025-06-20,Paused,1
+44,6,Machine Learning Engineer,Data & Analytics,Bengaluru,Full-Time,8,12,1660000,3200000,2025-06-23,Closed,4
+45,14,Investment Banking Analyst,Banking & Investment,Mumbai,Full-Time,0,2,890000,1370000,2025-06-26,Filled,3
+46,10,VLSI Design Engineer,Electronics & Embedded,Bengaluru,Full-Time,4,6,830000,1280000,2025-07-01,Closed,3
+47,28,Embedded Systems Engineer,Electronics & Embedded,Hyderabad,Full-Time,0,1,480000,650000,2025-07-01,Paused,2
+48,16,Product Manager,Project & Product Management,Kolkata,Full-Time,10,15,2380000,5130000,2025-07-10,Paused,2
+49,2,HR Analyst,Human Resources,Bengaluru,Contract,0,1,470000,640000,2025-07-14,Filled,4
+50,11,Mechanical Design Engineer,Design Engineering,Ahmedabad,Full-Time,8,12,860000,1650000,2025-07-14,Closed,1
+51,17,Audit Associate,Finance & Accounts,Bengaluru,Full-Time,4,6,530000,820000,2025-07-17,Closed,4
+52,7,Digital Marketing Executive,Marketing,Bengaluru,Full-Time,0,5,300000,650000,2025-07-18,Paused,3
+53,12,Robotics Engineer,Robotics & Automation,Chennai,Full-Time,2,6,490000,950000,2025-07-23,Filled,4
+54,8,PCB Design Engineer,Electronics & Embedded,Chandigarh,Full-Time,3,5,500000,760000,2025-07-24,Filled,1
+55,6,Power BI Developer,Data & Analytics,Mumbai,Full-Time,0,2,400000,610000,2025-07-30,Paused,1
+56,11,Industrial Engineer,Production & Manufacturing,Ahmedabad,Full-Time,1,3,380000,590000,2025-08-04,Filled,3
+57,6,Python Developer,Engineering,Bengaluru,Full-Time,1,3,520000,790000,2025-08-07,Filled,1
+58,9,Power Systems Engineer,Electrical Engineering,Chennai,Full-Time,3,6,560000,960000,2025-08-11,Closed,1
+59,16,Operations Analyst Intern,Operations & Supply Chain,Delhi,Internship,0,0,120000,240000,2025-08-12,Paused,3
+60,25,Logistics Coordinator,Operations & Supply Chain,Vadodara,Part-Time,0,1,130000,180000,2025-08-13,Closed,3
+61,28,Legal Associate,Legal,Nagpur,Part-Time,0,1,220000,300000,2025-08-18,Filled,2
+62,13,Automation Engineer,Robotics & Automation,Bengaluru,Full-Time,0,2,370000,570000,2025-08-22,Open,1
+63,6,Frontend Developer,Engineering,Bengaluru,Full-Time,1,3,460000,700000,2025-08-25,Open,1
+64,1,Cloud Engineer,IT Infrastructure,Pune,Full-Time,1,3,610000,940000,2025-08-26,Filled,1
+65,14,Financial Controller,Finance & Accounts,Nashik,Full-Time,10,15,2280000,4910000,2025-08-26,Open,1
+66,15,Banking Operations Associate,Banking & Investment,Pune,Full-Time,2,4,370000,570000,2025-08-28,Open,5
+67,15,Recruitment Coordinator,Human Resources,Bengaluru,Full-Time,3,5,440000,670000,2025-08-29,Paused,4
+68,21,Legal Associate,Legal,Bengaluru,Full-Time,2,5,480000,820000,2025-08-29,Open,2
+69,6,QA Engineer,Quality Assurance,Bengaluru,Contract,1,3,450000,700000,2025-09-01,Filled,2
+70,18,Logistics Coordinator,Operations & Supply Chain,Gurugram,Full-Time,2,6,350000,670000,2025-09-03,Open,3
+71,13,Mechanical Design Engineer,Design Engineering,Pune,Full-Time,4,6,540000,820000,2025-09-08,Open,1
+72,19,HR Executive,Human Resources,Mumbai,Part-Time,0,1,130000,180000,2025-09-08,Open,2
+73,27,Software Developer,Engineering,Delhi,Full-Time,3,5,540000,820000,2025-09-08,Open,5
+74,7,Account Manager,Sales,Pune,Full-Time,2,6,590000,1140000,2025-09-11,Open,2
+75,7,Electrical Engineer,Electrical Engineering,Pune,Full-Time,10,15,1030000,2230000,2025-09-11,Open,2
+76,5,AI Engineer,Data & Analytics,Chennai,Full-Time,2,5,730000,1250000,2025-09-15,Paused,2
+77,13,Recruitment Coordinator,Human Resources,Pune,Full-Time,0,5,260000,550000,2025-09-15,Open,4
+78,28,Market Research Analyst,Marketing,Delhi,Full-Time,4,7,550000,940000,2025-09-16,Open,1
+79,28,Supply Chain Analyst,Operations & Supply Chain,Delhi,Full-Time,3,5,590000,900000,2025-09-17,Open,2
+80,26,Software Tester,Quality Assurance,Jaipur,Full-Time,5,9,490000,950000,2025-09-19,Closed,5
+81,28,Tax Consultant,Finance & Accounts,Hyderabad,Full-Time,0,2,400000,610000,2025-09-29,Closed,3
+82,7,Sales Executive,Sales,Pune,Full-Time,0,1,310000,420000,2025-09-30,Open,2
+83,9,Production Engineer,Production & Manufacturing,Chennai,Full-Time,5,8,570000,970000,2025-09-30,Open,6
+84,22,Business Analyst,Business Analysis,Mumbai,Full-Time,0,2,440000,680000,2025-10-06,Open,1
+85,11,Power Systems Engineer,Electrical Engineering,Ahmedabad,Contract,3,6,630000,1080000,2025-10-07,Paused,2
+86,17,Risk Analyst,Risk & Credit,Delhi,Full-Time,0,5,460000,990000,2025-10-07,Open,1
+87,22,Market Research Analyst,Marketing,Kolkata,Full-Time,0,2,330000,500000,2025-10-07,Open,4
+88,8,Automobile Engineer Intern,Automotive Engineering,Nashik,Internship,0,0,96000,192000,2025-10-08,Paused,2
+89,29,Logistics Coordinator,Operations & Supply Chain,Hyderabad,Full-Time,0,3,240000,410000,2025-10-09,Open,2
+90,28,Java Developer,Engineering,Delhi,Full-Time,2,5,530000,920000,2025-10-10,Paused,1
+91,4,SQL Developer,Data & Analytics,Delhi,Contract,1,4,480000,830000,2025-10-13,Open,1
+92,11,HVAC Engineer,Maintenance & Facilities,Bengaluru,Full-Time,0,1,320000,430000,2025-10-13,Closed,2
+93,24,Software Developer,Engineering,Hyderabad,Full-Time,2,6,510000,980000,2025-10-13,Paused,2
+94,29,Embedded Systems Engineer,Electronics & Embedded,Hyderabad,Contract,0,2,450000,700000,2025-10-13,Open,2
+95,10,Database Administrator,IT Infrastructure,Aurangabad,Full-Time,3,6,600000,1030000,2025-10-16,Open,2
+96,22,Data Analyst,Data & Analytics,Mumbai,Full-Time,2,5,430000,730000,2025-10-21,Paused,2
+97,6,Account Manager,Sales,Bengaluru,Full-Time,6,10,900000,1740000,2025-10-23,Open,1
+98,25,Research Associate,Research,Vadodara,Full-Time,5,10,590000,1260000,2025-10-23,Open,2
+99,4,DevOps Engineer,IT Infrastructure,Pune,Contract,4,7,940000,1620000,2025-10-27,Open,4
+100,12,PCB Design Engineer,Electronics & Embedded,Coimbatore,Full-Time,0,3,310000,540000,2025-10-27,Open,1
+101,20,Research Associate,Research,Delhi,Full-Time,5,8,470000,800000,2025-10-27,Closed,3
+102,21,Product Manager,Project & Product Management,Bengaluru,Contract,8,12,2120000,4070000,2025-10-27,Open,2
+103,17,Cybersecurity Analyst,Information Security,Mumbai,Full-Time,8,12,1090000,2090000,2025-10-29,Open,1
+104,1,Power BI Developer,Data & Analytics,Aurangabad,Full-Time,2,5,510000,870000,2025-11-03,Open,3
+105,24,Marketing Analyst,Marketing,Hyderabad,Full-Time,5,9,680000,1300000,2025-11-04,Open,2
+106,14,Cybersecurity Analyst,Information Security,Mumbai,Full-Time,4,6,760000,1170000,2025-11-10,Open,4
+107,29,Accountant,Finance & Accounts,Hyderabad,Full-Time,2,5,320000,550000,2025-11-10,Open,3
+108,9,Production Engineer,Production & Manufacturing,Chennai,Full-Time,0,1,340000,460000,2025-11-11,Open,5
+109,27,Maintenance Engineer,Maintenance & Facilities,Chennai,Full-Time,0,2,250000,390000,2025-11-11,Open,6
+110,3,HR Executive,Human Resources,Hyderabad,Full-Time,4,6,450000,690000,2025-11-17,Open,1
+111,5,Frontend Developer,Engineering,Chennai,Full-Time,0,1,340000,460000,2025-11-17,Open,2
+112,16,Financial Analyst,Finance & Accounts,Delhi,Full-Time,7,11,890000,1720000,2025-11-17,Open,2
+113,8,Manufacturing Engineer,Production & Manufacturing,Nashik,Full-Time,2,4,380000,590000,2025-11-24,Open,3
+114,25,Payroll Specialist,Human Resources,Vadodara,Full-Time,1,3,350000,530000,2025-11-24,Open,1
+115,25,Procurement Executive,Operations & Supply Chain,Chennai,Full-Time,5,8,580000,990000,2025-12-03,Open,1
+116,14,Talent Acquisition Specialist,Human Resources,Mumbai,Full-Time,0,5,420000,920000,2025-12-04,Open,3
+117,21,Sales Manager,Sales,Bengaluru,Full-Time,8,12,1340000,2570000,2025-12-10,Open,1
+118,8,Network Engineer,IT Infrastructure,Ahmedabad,Full-Time,0,3,360000,610000,2025-12-11,Open,1
+119,17,Risk Analyst,Risk & Credit,Chennai,Full-Time,0,2,480000,740000,2025-12-11,Open,1
+120,7,Automation Engineer,Robotics & Automation,Bengaluru,Full-Time,2,4,580000,880000,2025-12-16,Open,3

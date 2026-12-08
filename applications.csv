@@ -1,0 +1,801 @@
+application_id,candidate_id,job_id,applied_date,application_source,application_stage,application_score
+1,490,2,2025-01-15,Campus Placement,Hired,83
+2,309,2,2025-01-19,Campus Placement,Rejected,59
+3,338,2,2025-01-23,LinkedIn,Rejected,69
+4,44,2,2025-01-25,Naukri,Hired,90
+5,372,1,2025-01-29,LinkedIn,Rejected,40
+6,190,1,2025-02-05,Indeed,Rejected,58
+7,327,2,2025-02-08,LinkedIn,Rejected,57
+8,238,3,2025-02-08,Company Website,Rejected,43
+9,71,4,2025-02-15,Naukri,Rejected,58
+10,315,6,2025-02-18,Employee Referral,Withdrawn,82
+11,397,2,2025-02-21,Naukri,Withdrawn,90
+12,370,6,2025-02-23,Employee Referral,Withdrawn,81
+13,330,3,2025-02-25,Indeed,Hired,92
+14,155,2,2025-02-26,Employee Referral,Hired,89
+15,16,7,2025-02-26,Employee Referral,Hired,91
+16,261,1,2025-02-28,Naukri,Rejected,50
+17,248,1,2025-02-28,LinkedIn,Hired,88
+18,369,6,2025-03-03,Company Website,Rejected,34
+19,162,6,2025-03-03,LinkedIn,Rejected,67
+20,253,7,2025-03-05,Indeed,Withdrawn,75
+21,222,2,2025-03-05,Naukri,Withdrawn,76
+22,401,4,2025-03-07,Employee Referral,Hired,89
+23,443,11,2025-03-07,LinkedIn,Hired,90
+24,297,11,2025-03-10,LinkedIn,Hired,92
+25,403,2,2025-03-12,Employee Referral,Hired,88
+26,225,7,2025-03-12,Indeed,Rejected,46
+27,449,7,2025-03-13,LinkedIn,Withdrawn,65
+28,75,13,2025-03-15,Company Website,Withdrawn,81
+29,311,10,2025-03-16,Naukri,Rejected,65
+30,467,8,2025-03-16,LinkedIn,Rejected,70
+31,252,14,2025-03-17,LinkedIn,Rejected,39
+32,351,17,2025-03-19,Indeed,Rejected,51
+33,250,2,2025-03-20,Naukri,Hired,86
+34,186,3,2025-03-20,Company Website,Rejected,56
+35,412,16,2025-03-22,LinkedIn,Rejected,62
+36,493,2,2025-03-22,Employee Referral,Hired,90
+37,278,5,2025-03-23,Company Website,Hired,86
+38,197,18,2025-03-24,Naukri,Rejected,38
+39,375,18,2025-03-27,Naukri,Rejected,40
+40,351,9,2025-03-28,Employee Referral,Withdrawn,75
+41,422,19,2025-03-29,Campus Placement,Hired,87
+42,90,9,2025-04-01,LinkedIn,Hired,82
+43,9,19,2025-04-04,Company Website,Hired,81
+44,179,4,2025-04-05,LinkedIn,Hired,91
+45,486,17,2025-04-08,Indeed,Rejected,69
+46,455,20,2025-04-09,LinkedIn,Hired,88
+47,21,16,2025-04-10,Company Website,Hired,89
+48,478,7,2025-04-12,Naukri,Withdrawn,87
+49,206,12,2025-04-14,Employee Referral,Withdrawn,78
+50,340,11,2025-04-15,Company Website,Rejected,63
+51,385,13,2025-04-15,Indeed,Withdrawn,72
+52,298,10,2025-04-17,Naukri,Rejected,39
+53,393,16,2025-04-20,LinkedIn,Rejected,63
+54,6,8,2025-04-20,LinkedIn,Hired,79
+55,68,22,2025-04-21,Indeed,Hired,89
+56,433,27,2025-04-21,Company Website,Hired,89
+57,126,15,2025-04-23,Company Website,Hired,80
+58,120,5,2025-04-23,Recruitment Agency,Rejected,70
+59,54,9,2025-04-23,Recruitment Agency,Withdrawn,48
+60,497,20,2025-04-25,LinkedIn,Withdrawn,62
+61,253,18,2025-04-25,LinkedIn,Withdrawn,54
+62,455,21,2025-04-25,Company Website,Rejected,45
+63,217,9,2025-04-26,Company Website,Rejected,53
+64,383,16,2025-04-26,Naukri,Hired,86
+65,390,7,2025-04-27,Company Website,Rejected,63
+66,279,12,2025-04-28,Indeed,Rejected,49
+67,187,18,2025-04-28,Indeed,Rejected,80
+68,47,17,2025-04-28,Naukri,Rejected,42
+69,240,27,2025-04-29,Employee Referral,Hired,91
+70,335,24,2025-04-30,Naukri,Withdrawn,82
+71,154,8,2025-04-30,Employee Referral,Rejected,49
+72,464,18,2025-05-02,Indeed,Hired,90
+73,165,11,2025-05-04,Company Website,Hired,83
+74,331,7,2025-05-04,Indeed,Withdrawn,69
+75,391,17,2025-05-05,Naukri,Hired,90
+76,257,22,2025-05-05,Naukri,Hired,85
+77,243,11,2025-05-05,Company Website,Withdrawn,87
+78,342,12,2025-05-06,LinkedIn,Hired,80
+79,456,23,2025-05-06,Indeed,Rejected,62
+80,396,25,2025-05-11,LinkedIn,Rejected,52
+81,244,31,2025-05-13,Company Website,Hired,82
+82,461,14,2025-05-14,Campus Placement,Withdrawn,70
+83,305,14,2025-05-15,LinkedIn,Rejected,76
+84,168,19,2025-05-15,Recruitment Agency,Withdrawn,58
+85,66,20,2025-05-15,Naukri,Withdrawn,71
+86,231,26,2025-05-16,Recruitment Agency,Hired,88
+87,136,22,2025-05-17,Campus Placement,Hired,84
+88,241,15,2025-05-18,Company Website,Rejected,55
+89,100,30,2025-05-18,LinkedIn,Hired,94
+90,298,31,2025-05-19,Indeed,Withdrawn,75
+91,461,19,2025-05-20,Campus Placement,Rejected,72
+92,456,24,2025-05-20,Naukri,Withdrawn,65
+93,244,20,2025-05-21,Company Website,Withdrawn,55
+94,343,25,2025-05-21,Employee Referral,Hired,88
+95,242,35,2025-05-23,LinkedIn,Rejected,39
+96,86,21,2025-05-24,LinkedIn,Rejected,74
+97,117,17,2025-05-24,Company Website,Withdrawn,79
+98,352,19,2025-05-26,Naukri,Hired,91
+99,473,23,2025-05-27,Recruitment Agency,Hired,93
+100,94,28,2025-05-29,Recruitment Agency,Rejected,70
+101,161,21,2025-05-29,LinkedIn,Hired,83
+102,294,21,2025-06-01,Campus Placement,Withdrawn,55
+103,288,33,2025-06-02,Employee Referral,Rejected,76
+104,296,19,2025-06-02,Campus Placement,Hired,93
+105,235,21,2025-06-02,LinkedIn,Rejected,45
+106,484,33,2025-06-02,Recruitment Agency,Rejected,59
+107,463,21,2025-06-07,Indeed,Rejected,34
+108,8,21,2025-06-07,Indeed,Rejected,56
+109,449,29,2025-06-08,LinkedIn,Rejected,37
+110,363,23,2025-06-08,Indeed,Withdrawn,57
+111,40,39,2025-06-10,Recruitment Agency,Withdrawn,67
+112,228,22,2025-06-10,Naukri,Hired,90
+113,140,28,2025-06-10,LinkedIn,Rejected,26
+114,18,37,2025-06-10,Recruitment Agency,Rejected,34
+115,323,34,2025-06-11,Employee Referral,Rejected,67
+116,108,35,2025-06-13,LinkedIn,Hired,84
+117,115,35,2025-06-14,Employee Referral,Hired,90
+118,492,22,2025-06-14,Company Website,Rejected,41
+119,149,27,2025-06-16,LinkedIn,Hired,88
+120,481,37,2025-06-17,Company Website,Rejected,63
+121,336,24,2025-06-17,Company Website,Hired,88
+122,162,41,2025-06-18,Campus Placement,Withdrawn,57
+123,197,26,2025-06-18,Employee Referral,Rejected,79
+124,45,35,2025-06-19,Recruitment Agency,Rejected,68
+125,226,26,2025-06-20,Naukri,Withdrawn,70
+126,419,38,2025-06-21,Company Website,Rejected,78
+127,309,42,2025-06-21,Company Website,Rejected,59
+128,231,38,2025-06-23,Company Website,Withdrawn,69
+129,197,38,2025-06-24,Indeed,Rejected,37
+130,256,30,2025-06-24,LinkedIn,Hired,90
+131,30,32,2025-06-24,Company Website,Withdrawn,59
+132,331,38,2025-06-25,Naukri,Rejected,56
+133,206,30,2025-06-27,LinkedIn,Rejected,31
+134,324,29,2025-06-27,Company Website,Withdrawn,57
+135,283,36,2025-06-28,Recruitment Agency,Withdrawn,86
+136,415,39,2025-06-30,Indeed,Screening,72
+137,421,46,2025-07-01,Indeed,Rejected,50
+138,349,36,2025-07-03,Recruitment Agency,Rejected,55
+139,390,38,2025-07-04,LinkedIn,Rejected,66
+140,8,36,2025-07-05,LinkedIn,Rejected,38
+141,23,39,2025-07-05,Employee Referral,Rejected,72
+142,177,34,2025-07-07,Naukri,Rejected,74
+143,176,47,2025-07-09,LinkedIn,Rejected,65
+144,112,38,2025-07-09,Employee Referral,Withdrawn,80
+145,388,33,2025-07-10,Indeed,Rejected,40
+146,111,35,2025-07-11,Employee Referral,Hired,87
+147,58,39,2025-07-12,LinkedIn,Applied,55
+148,307,32,2025-07-14,LinkedIn,Rejected,70
+149,432,40,2025-07-15,Naukri,Rejected,60
+150,449,38,2025-07-16,Company Website,Rejected,73
+151,436,38,2025-07-16,LinkedIn,Rejected,74
+152,251,49,2025-07-16,Naukri,Hired,81
+153,20,47,2025-07-17,LinkedIn,Withdrawn,87
+154,397,42,2025-07-21,LinkedIn,Applied,67
+155,225,38,2025-07-21,LinkedIn,Rejected,36
+156,225,52,2025-07-22,Employee Referral,Rejected,53
+157,450,38,2025-07-22,Indeed,Rejected,41
+158,198,50,2025-07-25,Naukri,Rejected,57
+159,409,51,2025-07-27,Company Website,Rejected,44
+160,206,48,2025-07-28,LinkedIn,Rejected,75
+161,234,44,2025-07-28,Employee Referral,Rejected,75
+162,125,49,2025-07-28,Employee Referral,Hired,82
+163,226,52,2025-08-01,Company Website,Rejected,47
+164,327,42,2025-08-01,Recruitment Agency,Rejected,61
+165,331,52,2025-08-02,LinkedIn,Rejected,50
+166,465,53,2025-08-03,Indeed,Hired,90
+167,265,38,2025-08-03,Indeed,Rejected,44
+168,340,41,2025-08-04,Employee Referral,Hired,86
+169,171,36,2025-08-06,LinkedIn,Hired,94
+170,107,41,2025-08-07,Campus Placement,Hired,87
+171,370,41,2025-08-07,Company Website,Hired,87
+172,163,40,2025-08-09,Company Website,Withdrawn,76
+173,182,39,2025-08-11,LinkedIn,Interview,75
+174,372,58,2025-08-12,LinkedIn,Rejected,61
+175,255,42,2025-08-14,Company Website,Rejected,45
+176,294,45,2025-08-15,Naukri,Hired,89
+177,253,38,2025-08-17,Company Website,Interview,71
+178,483,51,2025-08-19,Company Website,Rejected,67
+179,374,49,2025-08-21,Naukri,Hired,89
+180,272,56,2025-08-21,Naukri,Rejected,59
+181,203,47,2025-08-22,Indeed,Assessment,78
+182,453,39,2025-08-22,Naukri,Applied,62
+183,217,44,2025-08-24,LinkedIn,Withdrawn,86
+184,407,46,2025-08-25,Naukri,Rejected,67
+185,91,39,2025-08-25,LinkedIn,Withdrawn,76
+186,393,62,2025-08-26,LinkedIn,Rejected,82
+187,457,63,2025-08-26,Indeed,Rejected,60
+188,279,48,2025-08-26,Company Website,Rejected,49
+189,235,45,2025-08-28,Company Website,Hired,89
+190,226,38,2025-08-28,Company Website,Rejected,78
+191,18,53,2025-08-28,Company Website,Hired,86
+192,444,61,2025-08-28,Campus Placement,Hired,79
+193,475,56,2025-08-28,LinkedIn,Rejected,76
+194,382,65,2025-08-29,Naukri,Withdrawn,82
+195,247,57,2025-08-29,Employee Referral,Hired,88
+196,220,43,2025-08-30,LinkedIn,Applied,44
+197,450,52,2025-08-30,LinkedIn,Applied,55
+198,298,66,2025-08-30,Company Website,Rejected,59
+199,127,39,2025-08-30,LinkedIn,Rejected,39
+200,36,57,2025-08-30,Campus Placement,Rejected,59
+201,129,56,2025-08-31,LinkedIn,Hired,85
+202,284,63,2025-09-01,Employee Referral,Rejected,72
+203,413,50,2025-09-01,Naukri,Withdrawn,70
+204,183,42,2025-09-02,Company Website,Applied,49
+205,79,61,2025-09-03,Campus Placement,Withdrawn,82
+206,39,57,2025-09-04,LinkedIn,Rejected,84
+207,338,42,2025-09-04,Naukri,Applied,68
+208,432,63,2025-09-05,LinkedIn,Rejected,64
+209,298,45,2025-09-06,Naukri,Hired,90
+210,466,65,2025-09-06,LinkedIn,Rejected,51
+211,181,67,2025-09-07,Company Website,Rejected,34
+212,142,69,2025-09-08,Employee Referral,Rejected,74
+213,271,71,2025-09-09,Naukri,Rejected,71
+214,27,67,2025-09-09,Company Website,Rejected,41
+215,65,58,2025-09-09,LinkedIn,Rejected,54
+216,30,48,2025-09-09,LinkedIn,Interview,76
+217,107,59,2025-09-10,LinkedIn,Rejected,59
+218,434,63,2025-09-10,Naukri,Rejected,31
+219,370,59,2025-09-10,Campus Placement,Rejected,48
+220,265,52,2025-09-11,Employee Referral,Withdrawn,86
+221,219,63,2025-09-12,LinkedIn,Rejected,75
+222,288,51,2025-09-12,LinkedIn,Withdrawn,64
+223,117,55,2025-09-12,LinkedIn,Rejected,52
+224,176,54,2025-09-12,Company Website,Hired,86
+225,424,49,2025-09-12,Naukri,Rejected,61
+226,362,68,2025-09-13,Indeed,Rejected,58
+227,110,68,2025-09-13,Indeed,Rejected,56
+228,344,61,2025-09-13,Employee Referral,Hired,87
+229,413,71,2025-09-13,Naukri,Withdrawn,57
+230,321,49,2025-09-14,Employee Referral,Rejected,26
+231,489,53,2025-09-14,LinkedIn,Hired,87
+232,237,50,2025-09-14,Employee Referral,Withdrawn,84
+233,148,64,2025-09-14,LinkedIn,Rejected,36
+234,245,65,2025-09-15,Company Website,Interview,69
+235,379,43,2025-09-16,Recruitment Agency,Applied,61
+236,66,66,2025-09-16,LinkedIn,Interview,69
+237,101,71,2025-09-16,Company Website,Rejected,51
+238,459,39,2025-09-16,LinkedIn,Offer,93
+239,34,69,2025-09-16,Company Website,Hired,78
+240,416,49,2025-09-16,Naukri,Hired,90
+241,254,47,2025-09-16,Indeed,Screening,58
+242,29,79,2025-09-17,LinkedIn,Hired,88
+243,197,52,2025-09-17,Indeed,Rejected,58
+244,390,52,2025-09-17,Company Website,Offer,85
+245,373,52,2025-09-17,Indeed,Rejected,67
+246,306,47,2025-09-19,LinkedIn,Applied,61
+247,470,65,2025-09-19,LinkedIn,Withdrawn,82
+248,396,78,2025-09-19,LinkedIn,Rejected,74
+249,222,42,2025-09-20,Employee Referral,Rejected,58
+250,323,70,2025-09-20,Recruitment Agency,Rejected,71
+251,33,61,2025-09-20,Naukri,Rejected,71
+252,469,60,2025-09-21,Naukri,Rejected,35
+253,163,63,2025-09-21,Indeed,Applied,75
+254,461,74,2025-09-22,Company Website,Rejected,61
+255,3,65,2025-09-22,Recruitment Agency,Screening,68
+256,43,61,2025-09-22,LinkedIn,Rejected,41
+257,122,73,2025-09-23,Company Website,Screening,72
+258,28,48,2025-09-23,Employee Referral,Interview,80
+259,175,69,2025-09-24,Naukri,Hired,85
+260,71,49,2025-09-25,Company Website,Rejected,81
+261,474,73,2025-09-26,Indeed,Hired,78
+262,50,47,2025-09-26,Employee Referral,Withdrawn,65
+263,27,77,2025-09-26,Company Website,Hired,80
+264,52,64,2025-09-27,Indeed,Rejected,41
+265,152,54,2025-09-27,Company Website,Rejected,46
+266,306,54,2025-09-28,Company Website,Withdrawn,77
+267,157,67,2025-09-29,LinkedIn,Applied,64
+268,205,78,2025-09-29,LinkedIn,Interview,79
+269,425,74,2025-09-29,Employee Referral,Withdrawn,81
+270,253,52,2025-09-30,LinkedIn,Applied,61
+271,438,78,2025-09-30,Naukri,Rejected,59
+272,162,59,2025-10-01,LinkedIn,Rejected,61
+273,185,53,2025-10-01,Recruitment Agency,Hired,89
+274,139,70,2025-10-03,Employee Referral,Hired,77
+275,158,83,2025-10-03,Indeed,Rejected,62
+276,67,78,2025-10-03,LinkedIn,Rejected,40
+277,444,68,2025-10-04,Campus Placement,Rejected,73
+278,85,79,2025-10-04,Company Website,Interview,71
+279,43,68,2025-10-05,LinkedIn,Withdrawn,85
+280,135,67,2025-10-05,LinkedIn,Rejected,39
+281,174,83,2025-10-05,LinkedIn,Rejected,64
+282,64,75,2025-10-05,Employee Referral,Applied,68
+283,376,82,2025-10-05,LinkedIn,Rejected,77
+284,468,71,2025-10-05,Indeed,Offer,79
+285,263,47,2025-10-05,Company Website,Applied,67
+286,439,67,2025-10-06,LinkedIn,Applied,50
+287,406,70,2025-10-06,Indeed,Screening,48
+288,495,59,2025-10-06,Indeed,Interview,77
+289,252,82,2025-10-07,Recruitment Agency,Rejected,68
+290,172,67,2025-10-07,Employee Referral,Withdrawn,91
+291,95,47,2025-10-07,Company Website,Applied,49
+292,436,52,2025-10-08,Indeed,Withdrawn,56
+293,94,71,2025-10-08,LinkedIn,Rejected,78
+294,60,48,2025-10-08,LinkedIn,Applied,52
+295,478,52,2025-10-09,Naukri,Rejected,36
+296,461,82,2025-10-09,Campus Placement,Interview,78
+297,76,65,2025-10-09,Recruitment Agency,Screening,62
+298,378,84,2025-10-09,LinkedIn,Withdrawn,69
+299,418,67,2025-10-09,Company Website,Screening,52
+300,293,56,2025-10-09,Employee Referral,Hired,87
+301,54,76,2025-10-09,LinkedIn,Rejected,75
+302,371,83,2025-10-10,Naukri,Rejected,70
+303,399,84,2025-10-10,Company Website,Withdrawn,84
+304,351,55,2025-10-10,Naukri,Interview,76
+305,47,55,2025-10-10,Campus Placement,Offer,76
+306,77,78,2025-10-11,LinkedIn,Screening,52
+307,2,75,2025-10-11,Indeed,Rejected,30
+308,323,60,2025-10-12,Indeed,Rejected,54
+309,388,81,2025-10-12,LinkedIn,Hired,96
+310,190,85,2025-10-13,Naukri,Offer,89
+311,26,48,2025-10-13,Recruitment Agency,Hired,87
+312,186,56,2025-10-14,Company Website,Hired,89
+313,79,68,2025-10-14,LinkedIn,Applied,63
+314,147,76,2025-10-14,Naukri,Rejected,53
+315,208,83,2025-10-14,LinkedIn,Withdrawn,73
+316,163,93,2025-10-14,LinkedIn,Withdrawn,81
+317,156,63,2025-10-14,Naukri,Withdrawn,63
+318,292,63,2025-10-15,Recruitment Agency,Applied,58
+319,234,76,2025-10-15,Employee Referral,Applied,71
+320,232,57,2025-10-15,Naukri,Rejected,62
+321,105,75,2025-10-16,Company Website,Rejected,37
+322,380,48,2025-10-17,Naukri,Applied,70
+323,379,63,2025-10-17,LinkedIn,Offer,86
+324,286,56,2025-10-17,LinkedIn,Rejected,38
+325,299,79,2025-10-18,Company Website,Applied,68
+326,414,83,2025-10-18,LinkedIn,Rejected,65
+327,449,52,2025-10-19,Naukri,Rejected,49
+328,14,78,2025-10-19,Company Website,Rejected,68
+329,29,70,2025-10-19,Employee Referral,Rejected,26
+330,474,93,2025-10-19,LinkedIn,Withdrawn,69
+331,232,93,2025-10-19,Naukri,Rejected,80
+332,144,86,2025-10-20,Naukri,Withdrawn,47
+333,214,68,2025-10-20,LinkedIn,Withdrawn,90
+334,23,74,2025-10-20,Naukri,Rejected,54
+335,15,88,2025-10-21,Campus Placement,Withdrawn,72
+336,117,96,2025-10-22,Employee Referral,Rejected,75
+337,426,95,2025-10-22,Recruitment Agency,Withdrawn,90
+338,193,84,2025-10-22,LinkedIn,Assessment,83
+339,176,94,2025-10-23,Naukri,Rejected,67
+340,65,75,2025-10-23,LinkedIn,Interview,83
+341,471,67,2025-10-23,Company Website,Rejected,66
+342,425,82,2025-10-23,LinkedIn,Interview,82
+343,224,83,2025-10-23,Employee Referral,Rejected,46
+344,193,59,2025-10-24,Recruitment Agency,Applied,57
+345,344,68,2025-10-24,Company Website,Rejected,75
+346,199,87,2025-10-24,Employee Referral,Rejected,64
+347,404,67,2025-10-25,LinkedIn,Withdrawn,73
+348,241,77,2025-10-25,Company Website,Hired,93
+349,166,64,2025-10-25,Indeed,Hired,86
+350,209,78,2025-10-25,Employee Referral,Withdrawn,70
+351,442,95,2025-10-25,Indeed,Rejected,52
+352,323,79,2025-10-26,LinkedIn,Withdrawn,66
+353,307,102,2025-10-27,Recruitment Agency,Withdrawn,66
+354,96,93,2025-10-27,Recruitment Agency,Rejected,64
+355,285,77,2025-10-27,Recruitment Agency,Applied,58
+356,485,74,2025-10-27,LinkedIn,Rejected,45
+357,103,99,2025-10-27,Naukri,Rejected,54
+358,440,99,2025-10-28,Indeed,Rejected,59
+359,486,55,2025-10-28,Company Website,Rejected,66
+360,495,84,2025-10-29,Indeed,Rejected,44
+361,28,102,2025-10-29,Employee Referral,Rejected,24
+362,153,66,2025-10-29,LinkedIn,Applied,71
+363,116,70,2025-10-29,Employee Referral,Hired,90
+364,369,59,2025-10-30,Company Website,Interview,76
+365,64,85,2025-10-30,LinkedIn,Withdrawn,65
+366,131,67,2025-10-30,Naukri,Offer,73
+367,199,78,2025-10-30,LinkedIn,Interview,72
+368,396,101,2025-10-30,Company Website,Rejected,57
+369,36,90,2025-10-31,LinkedIn,Interview,70
+370,323,89,2025-10-31,Naukri,Applied,56
+371,452,91,2025-10-31,Company Website,Applied,64
+372,392,68,2025-10-31,Company Website,Rejected,56
+373,92,86,2025-10-31,Campus Placement,Applied,70
+374,119,93,2025-10-31,LinkedIn,Rejected,80
+375,82,67,2025-10-31,LinkedIn,Applied,60
+376,333,70,2025-10-31,Indeed,Rejected,50
+377,47,96,2025-10-31,Employee Referral,Rejected,59
+378,142,80,2025-10-31,Indeed,Rejected,56
+379,322,83,2025-10-31,Company Website,Applied,83
+380,151,88,2025-10-31,Naukri,Rejected,79
+381,314,55,2025-11-01,Indeed,Applied,52
+382,220,93,2025-11-01,Indeed,Interview,79
+383,178,84,2025-11-01,Employee Referral,Interview,78
+384,22,63,2025-11-02,Naukri,Screening,63
+385,81,59,2025-11-02,Company Website,Rejected,64
+386,206,102,2025-11-02,Naukri,Rejected,64
+387,313,65,2025-11-03,LinkedIn,Rejected,79
+388,243,59,2025-11-03,LinkedIn,Applied,71
+389,75,84,2025-11-03,LinkedIn,Rejected,53
+390,448,83,2025-11-03,Company Website,Interview,73
+391,268,84,2025-11-04,LinkedIn,Withdrawn,62
+392,331,105,2025-11-04,Naukri,Withdrawn,84
+393,301,90,2025-11-04,Company Website,Interview,77
+394,128,89,2025-11-05,Naukri,Rejected,74
+395,494,104,2025-11-05,Naukri,Rejected,46
+396,13,103,2025-11-05,LinkedIn,Rejected,75
+397,237,71,2025-11-06,Company Website,Withdrawn,72
+398,372,85,2025-11-06,Naukri,Withdrawn,85
+399,162,70,2025-11-06,LinkedIn,Applied,65
+400,290,93,2025-11-06,Company Website,Rejected,72
+401,427,66,2025-11-06,LinkedIn,Interview,82
+402,361,104,2025-11-07,Indeed,Rejected,74
+403,482,94,2025-11-07,Campus Placement,Withdrawn,68
+404,400,94,2025-11-07,LinkedIn,Rejected,64
+405,285,67,2025-11-07,Naukri,Rejected,48
+406,417,65,2025-11-07,Company Website,Rejected,68
+407,167,82,2025-11-08,Campus Placement,Offer,83
+408,484,81,2025-11-08,LinkedIn,Hired,91
+409,267,67,2025-11-08,LinkedIn,Applied,65
+410,159,73,2025-11-08,LinkedIn,Applied,60
+411,453,74,2025-11-08,LinkedIn,Interview,75
+412,140,71,2025-11-08,Naukri,Offer,92
+413,458,100,2025-11-08,LinkedIn,Withdrawn,76
+414,148,99,2025-11-08,Naukri,Interview,75
+415,491,104,2025-11-08,Naukri,Withdrawn,59
+416,460,91,2025-11-09,Naukri,Rejected,49
+417,72,80,2025-11-09,Indeed,Rejected,35
+418,143,85,2025-11-09,Naukri,Interview,70
+419,302,102,2025-11-09,Employee Referral,Rejected,47
+420,67,87,2025-11-10,Company Website,Rejected,69
+421,486,104,2025-11-10,Naukri,Withdrawn,88
+422,162,89,2025-11-10,Indeed,Offer,93
+423,314,104,2025-11-10,Company Website,Rejected,58
+424,25,103,2025-11-10,LinkedIn,Rejected,75
+425,291,83,2025-11-10,Employee Referral,Withdrawn,77
+426,306,94,2025-11-10,Indeed,Rejected,70
+427,438,105,2025-11-11,LinkedIn,Rejected,48
+428,305,82,2025-11-11,Employee Referral,Withdrawn,79
+429,386,108,2025-11-11,Employee Referral,Rejected,59
+430,484,107,2025-11-11,Naukri,Rejected,72
+431,203,100,2025-11-11,LinkedIn,Rejected,67
+432,127,74,2025-11-11,Recruitment Agency,Applied,58
+433,355,83,2025-11-11,Recruitment Agency,Withdrawn,68
+434,288,107,2025-11-11,LinkedIn,Offer,85
+435,293,108,2025-11-11,Indeed,Rejected,70
+436,282,84,2025-11-11,LinkedIn,Rejected,49
+437,20,94,2025-11-12,LinkedIn,Rejected,47
+438,113,106,2025-11-12,Indeed,Rejected,62
+439,460,104,2025-11-12,Employee Referral,Rejected,51
+440,146,93,2025-11-12,Recruitment Agency,Applied,48
+441,438,87,2025-11-12,Company Website,Applied,44
+442,141,89,2025-11-12,Naukri,Rejected,67
+443,254,94,2025-11-12,Indeed,Withdrawn,87
+444,81,84,2025-11-12,Employee Referral,Applied,63
+445,4,65,2025-11-13,Recruitment Agency,Screening,70
+446,67,105,2025-11-13,LinkedIn,Rejected,71
+447,423,84,2025-11-13,LinkedIn,Applied,75
+448,454,104,2025-11-13,LinkedIn,Rejected,46
+449,164,84,2025-11-13,Employee Referral,Screening,53
+450,36,93,2025-11-13,Company Website,Withdrawn,49
+451,50,94,2025-11-13,Company Website,Rejected,83
+452,204,93,2025-11-14,Company Website,Rejected,72
+453,38,68,2025-11-14,Naukri,Applied,63
+454,432,90,2025-11-14,LinkedIn,Rejected,71
+455,156,90,2025-11-14,Naukri,Interview,71
+456,384,109,2025-11-14,Naukri,Withdrawn,74
+457,223,85,2025-11-14,Indeed,Rejected,69
+458,212,76,2025-11-14,Naukri,Interview,80
+459,477,68,2025-11-15,LinkedIn,Applied,66
+460,264,66,2025-11-15,Indeed,Withdrawn,80
+461,117,104,2025-11-15,LinkedIn,Offer,83
+462,348,82,2025-11-15,LinkedIn,Applied,68
+463,259,109,2025-11-16,Company Website,Withdrawn,80
+464,300,78,2025-11-16,Naukri,Assessment,73
+465,346,67,2025-11-16,Naukri,Applied,70
+466,61,88,2025-11-16,LinkedIn,Assessment,65
+467,218,104,2025-11-16,Naukri,Withdrawn,72
+468,80,72,2025-11-16,Naukri,Applied,74
+469,106,108,2025-11-16,Indeed,Applied,60
+470,394,71,2025-11-16,Naukri,Rejected,52
+471,395,106,2025-11-17,Company Website,Rejected,77
+472,351,96,2025-11-17,LinkedIn,Screening,70
+473,463,112,2025-11-17,LinkedIn,Withdrawn,81
+474,315,59,2025-11-17,Naukri,Screening,70
+475,459,97,2025-11-17,Company Website,Withdrawn,57
+476,263,94,2025-11-17,Indeed,Interview,74
+477,378,59,2025-11-17,Company Website,Rejected,75
+478,74,111,2025-11-17,Employee Referral,Withdrawn,83
+479,245,112,2025-11-17,Naukri,Withdrawn,55
+480,87,84,2025-11-17,Company Website,Applied,55
+481,1,67,2025-11-18,Indeed,Screening,62
+482,246,99,2025-11-18,Employee Referral,Rejected,43
+483,152,100,2025-11-18,Company Website,Interview,80
+484,202,112,2025-11-18,Indeed,Rejected,60
+485,150,108,2025-11-18,Indeed,Rejected,66
+486,59,63,2025-11-18,Employee Referral,Assessment,71
+487,120,107,2025-11-18,Company Website,Withdrawn,73
+488,209,87,2025-11-19,Naukri,Assessment,57
+489,197,105,2025-11-19,Company Website,Withdrawn,86
+490,261,75,2025-11-19,Naukri,Applied,54
+491,432,111,2025-11-19,Naukri,Interview,81
+492,261,85,2025-11-19,Employee Referral,Applied,52
+493,5,108,2025-11-19,Campus Placement,Rejected,70
+494,211,94,2025-11-19,LinkedIn,Rejected,78
+495,428,87,2025-11-20,Employee Referral,Rejected,62
+496,128,79,2025-11-20,Company Website,Applied,58
+497,36,111,2025-11-20,Indeed,Rejected,67
+498,277,63,2025-11-20,LinkedIn,Interview,85
+499,186,108,2025-11-20,LinkedIn,Rejected,79
+500,318,92,2025-11-21,Company Website,Rejected,48
+501,143,75,2025-11-21,Employee Referral,Screening,68
+502,56,62,2025-11-21,LinkedIn,Applied,42
+503,356,106,2025-11-21,Naukri,Rejected,44
+504,279,102,2025-11-21,Employee Referral,Applied,65
+505,24,105,2025-11-21,Indeed,Rejected,60
+506,52,99,2025-11-21,Recruitment Agency,Withdrawn,71
+507,462,88,2025-11-21,Naukri,Rejected,70
+508,168,82,2025-11-21,Naukri,Interview,80
+509,480,83,2025-11-22,Indeed,Rejected,44
+510,449,105,2025-11-22,Naukri,Offer,88
+511,275,65,2025-11-22,LinkedIn,Screening,74
+512,410,67,2025-11-22,Company Website,Withdrawn,54
+513,266,96,2025-11-22,Campus Placement,Applied,74
+514,402,67,2025-11-22,LinkedIn,Interview,81
+515,69,65,2025-11-23,LinkedIn,Applied,59
+516,69,112,2025-11-23,LinkedIn,Rejected,33
+517,479,112,2025-11-23,Naukri,Withdrawn,69
+518,396,87,2025-11-23,Recruitment Agency,Rejected,43
+519,196,71,2025-11-23,Indeed,Applied,78
+520,270,106,2025-11-23,Recruitment Agency,Rejected,58
+521,71,72,2025-11-23,Employee Referral,Rejected,69
+522,24,87,2025-11-24,Company Website,Screening,66
+523,432,93,2025-11-24,Naukri,Screening,52
+524,19,113,2025-11-24,LinkedIn,Withdrawn,71
+525,132,113,2025-11-24,Employee Referral,Rejected,67
+526,448,108,2025-11-24,LinkedIn,Applied,50
+527,337,67,2025-11-24,Recruitment Agency,Rejected,47
+528,388,107,2025-11-24,Campus Placement,Rejected,47
+529,53,111,2025-11-25,Employee Referral,Withdrawn,73
+530,156,111,2025-11-25,Company Website,Interview,76
+531,454,96,2025-11-25,LinkedIn,Interview,77
+532,65,85,2025-11-25,Indeed,Rejected,36
+533,485,82,2025-11-25,Naukri,Rejected,33
+534,357,84,2025-11-26,Campus Placement,Interview,86
+535,70,104,2025-11-26,Indeed,Rejected,44
+536,304,108,2025-11-26,Company Website,Rejected,52
+537,96,111,2025-11-26,Company Website,Rejected,71
+538,377,111,2025-11-26,LinkedIn,Rejected,65
+539,428,78,2025-11-26,Recruitment Agency,Applied,68
+540,483,107,2025-11-26,LinkedIn,Withdrawn,78
+541,450,105,2025-11-26,LinkedIn,Rejected,31
+542,134,113,2025-11-26,Naukri,Rejected,43
+543,499,112,2025-11-27,Recruitment Agency,Withdrawn,63
+544,95,94,2025-11-27,Campus Placement,Applied,45
+545,124,65,2025-11-27,Company Website,Interview,85
+546,205,105,2025-11-27,Naukri,Rejected,47
+547,472,88,2025-11-27,LinkedIn,Rejected,74
+548,35,107,2025-11-27,Campus Placement,Applied,72
+549,216,67,2025-11-28,LinkedIn,Assessment,79
+550,452,95,2025-11-28,Indeed,Rejected,63
+551,180,109,2025-11-28,Naukri,Applied,54
+552,104,106,2025-11-28,Indeed,Rejected,51
+553,207,108,2025-11-28,LinkedIn,Withdrawn,74
+554,160,88,2025-11-29,Indeed,Interview,75
+555,42,76,2025-11-29,Naukri,Applied,73
+556,345,106,2025-11-29,Employee Referral,Applied,77
+557,396,98,2025-11-29,Company Website,Applied,66
+558,93,107,2025-11-29,Company Website,Screening,76
+559,500,67,2025-11-29,Company Website,Applied,67
+560,321,110,2025-11-29,LinkedIn,Rejected,51
+561,217,76,2025-11-29,LinkedIn,Applied,73
+562,88,67,2025-11-30,LinkedIn,Screening,78
+563,492,88,2025-11-30,Naukri,Interview,79
+564,191,72,2025-11-30,Naukri,Applied,82
+565,379,111,2025-11-30,Company Website,Rejected,77
+566,133,114,2025-11-30,Naukri,Rejected,70
+567,7,106,2025-12-01,Naukri,Rejected,66
+568,469,79,2025-12-01,Recruitment Agency,Applied,59
+569,460,96,2025-12-01,Company Website,Interview,84
+570,31,108,2025-12-01,Employee Referral,Applied,83
+571,230,113,2025-12-01,Company Website,Offer,86
+572,241,67,2025-12-01,Employee Referral,Rejected,27
+573,201,108,2025-12-01,Company Website,Rejected,34
+574,430,107,2025-12-01,Company Website,Applied,65
+575,76,112,2025-12-01,Naukri,Rejected,81
+576,437,84,2025-12-01,LinkedIn,Applied,58
+577,411,63,2025-12-01,Employee Referral,Applied,69
+578,118,103,2025-12-01,Indeed,Interview,74
+579,445,113,2025-12-01,Employee Referral,Rejected,66
+580,71,110,2025-12-02,Company Website,Assessment,66
+581,313,112,2025-12-02,LinkedIn,Rejected,36
+582,406,79,2025-12-02,Naukri,Interview,81
+583,469,70,2025-12-02,Recruitment Agency,Applied,50
+584,405,84,2025-12-03,LinkedIn,Interview,61
+585,238,113,2025-12-03,Company Website,Rejected,70
+586,37,84,2025-12-03,Recruitment Agency,Withdrawn,50
+587,408,109,2025-12-03,Employee Referral,Rejected,79
+588,274,103,2025-12-03,Employee Referral,Rejected,55
+589,305,74,2025-12-03,Naukri,Applied,59
+590,60,102,2025-12-03,Company Website,Applied,48
+591,49,82,2025-12-03,LinkedIn,Applied,76
+592,50,100,2025-12-04,LinkedIn,Applied,60
+593,467,110,2025-12-04,LinkedIn,Applied,66
+594,496,113,2025-12-04,Indeed,Applied,67
+595,184,106,2025-12-04,Company Website,Rejected,64
+596,188,112,2025-12-05,Company Website,Rejected,48
+597,24,78,2025-12-05,Naukri,Applied,69
+598,169,76,2025-12-05,Naukri,Assessment,73
+599,341,116,2025-12-05,Indeed,Interview,80
+600,86,112,2025-12-05,Indeed,Rejected,50
+601,451,109,2025-12-05,Naukri,Assessment,75
+602,227,106,2025-12-05,Indeed,Rejected,67
+603,121,106,2025-12-05,Company Website,Rejected,71
+604,354,108,2025-12-05,Recruitment Agency,Assessment,74
+605,260,88,2025-12-05,Campus Placement,Applied,60
+606,55,113,2025-12-06,Employee Referral,Applied,75
+607,274,106,2025-12-06,Naukri,Withdrawn,78
+608,488,112,2025-12-06,Recruitment Agency,Applied,69
+609,84,93,2025-12-06,LinkedIn,Rejected,47
+610,241,116,2025-12-06,LinkedIn,Withdrawn,63
+611,273,108,2025-12-07,Naukri,Interview,70
+612,347,104,2025-12-07,LinkedIn,Rejected,50
+613,415,74,2025-12-07,LinkedIn,Screening,59
+614,431,90,2025-12-07,Naukri,Assessment,64
+615,258,116,2025-12-07,Naukri,Rejected,69
+616,281,112,2025-12-07,Company Website,Assessment,82
+617,381,109,2025-12-08,Company Website,Withdrawn,71
+618,210,112,2025-12-08,Naukri,Withdrawn,53
+619,288,114,2025-12-08,Naukri,Rejected,53
+620,32,111,2025-12-08,LinkedIn,Rejected,36
+621,199,101,2025-12-08,Employee Referral,Rejected,47
+622,364,108,2025-12-08,Employee Referral,Rejected,50
+623,163,111,2025-12-09,LinkedIn,Rejected,33
+624,389,108,2025-12-09,LinkedIn,Screening,61
+625,200,106,2025-12-09,Naukri,Interview,69
+626,12,113,2025-12-09,Naukri,Applied,69
+627,359,116,2025-12-09,Indeed,Applied,71
+628,66,86,2025-12-09,Employee Referral,Assessment,68
+629,243,84,2025-12-09,LinkedIn,Interview,77
+630,446,91,2025-12-10,Naukri,Withdrawn,56
+631,23,117,2025-12-10,Naukri,Rejected,75
+632,229,115,2025-12-10,Employee Referral,Interview,76
+633,310,68,2025-12-10,Campus Placement,Applied,46
+634,316,113,2025-12-10,LinkedIn,Rejected,39
+635,200,103,2025-12-10,Naukri,Screening,72
+636,329,103,2025-12-10,Indeed,Interview,84
+637,445,108,2025-12-10,Company Website,Applied,53
+638,40,97,2025-12-10,Company Website,Applied,73
+639,145,92,2025-12-10,LinkedIn,Rejected,69
+640,156,93,2025-12-11,Company Website,Assessment,82
+641,77,87,2025-12-11,Naukri,Applied,73
+642,415,117,2025-12-11,LinkedIn,Rejected,62
+643,207,113,2025-12-11,Indeed,Withdrawn,72
+644,223,75,2025-12-11,Naukri,Rejected,60
+645,71,116,2025-12-11,Company Website,Applied,57
+646,46,119,2025-12-11,Company Website,Rejected,53
+647,205,87,2025-12-11,Employee Referral,Rejected,37
+648,99,116,2025-12-11,LinkedIn,Applied,61
+649,127,117,2025-12-11,LinkedIn,Rejected,77
+650,102,99,2025-12-12,Recruitment Agency,Applied,61
+651,170,119,2025-12-12,Recruitment Agency,Rejected,34
+652,353,105,2025-12-12,Recruitment Agency,Screening,76
+653,387,88,2025-12-12,LinkedIn,Applied,65
+654,303,112,2025-12-12,Indeed,Rejected,35
+655,215,91,2025-12-12,Naukri,Applied,50
+656,487,99,2025-12-12,Company Website,Applied,55
+657,300,87,2025-12-12,Naukri,Screening,57
+658,308,109,2025-12-12,Company Website,Applied,60
+659,73,109,2025-12-12,Employee Referral,Applied,76
+660,209,98,2025-12-12,Company Website,Applied,77
+661,78,114,2025-12-13,Recruitment Agency,Applied,66
+662,269,108,2025-12-13,Campus Placement,Applied,81
+663,138,79,2025-12-13,Company Website,Applied,65
+664,469,115,2025-12-13,Company Website,Applied,37
+665,194,108,2025-12-13,Indeed,Screening,49
+666,236,106,2025-12-13,Company Website,Interview,83
+667,33,68,2025-12-13,Indeed,Screening,66
+668,80,114,2025-12-14,Company Website,Withdrawn,51
+669,158,113,2025-12-14,Company Website,Assessment,68
+670,341,114,2025-12-14,Indeed,Interview,71
+671,341,110,2025-12-14,LinkedIn,Applied,70
+672,267,116,2025-12-14,Indeed,Assessment,69
+673,332,93,2025-12-14,Company Website,Screening,73
+674,114,93,2025-12-14,LinkedIn,Rejected,51
+675,134,108,2025-12-14,Employee Referral,Assessment,56
+676,277,111,2025-12-14,Company Website,Rejected,52
+677,30,102,2025-12-15,LinkedIn,Withdrawn,72
+678,349,119,2025-12-15,Employee Referral,Rejected,47
+679,39,76,2025-12-15,Naukri,Screening,48
+680,153,86,2025-12-15,LinkedIn,Applied,54
+681,351,104,2025-12-15,Employee Referral,Applied,53
+682,390,105,2025-12-15,Naukri,Applied,73
+683,379,93,2025-12-15,Indeed,Applied,51
+684,358,94,2025-12-15,Indeed,Applied,63
+685,117,91,2025-12-16,Company Website,Applied,76
+686,91,74,2025-12-16,Company Website,Applied,58
+687,280,113,2025-12-16,Indeed,Applied,59
+688,317,99,2025-12-16,Company Website,Rejected,55
+689,95,100,2025-12-16,Campus Placement,Screening,56
+690,486,96,2025-12-16,LinkedIn,Applied,54
+691,8,112,2025-12-16,Company Website,Applied,60
+692,233,106,2025-12-16,Company Website,Rejected,41
+693,326,90,2025-12-16,LinkedIn,Applied,75
+694,57,109,2025-12-16,Employee Referral,Withdrawn,74
+695,339,85,2025-12-16,Recruitment Agency,Applied,50
+696,70,91,2025-12-17,Indeed,Rejected,43
+697,406,89,2025-12-17,Recruitment Agency,Applied,61
+698,270,118,2025-12-17,Naukri,Rejected,35
+699,192,106,2025-12-17,Indeed,Applied,56
+700,435,119,2025-12-17,Indeed,Rejected,47
+701,19,108,2025-12-17,Recruitment Agency,Applied,78
+702,47,91,2025-12-17,Campus Placement,Applied,63
+703,295,95,2025-12-18,Naukri,Rejected,53
+704,350,102,2025-12-18,Employee Referral,Screening,78
+705,409,114,2025-12-18,LinkedIn,Rejected,38
+706,266,91,2025-12-18,Recruitment Agency,Applied,81
+707,335,108,2025-12-18,Naukri,Applied,62
+708,48,115,2025-12-18,Naukri,Assessment,68
+709,498,112,2025-12-18,Indeed,Rejected,42
+710,122,111,2025-12-18,LinkedIn,Rejected,31
+711,459,117,2025-12-18,LinkedIn,Applied,63
+712,220,90,2025-12-19,Company Website,Applied,58
+713,280,108,2025-12-19,LinkedIn,Applied,74
+714,453,117,2025-12-19,Indeed,Rejected,33
+715,287,106,2025-12-19,LinkedIn,Applied,68
+716,328,84,2025-12-19,Recruitment Agency,Applied,47
+717,221,113,2025-12-19,LinkedIn,Applied,49
+718,203,94,2025-12-19,LinkedIn,Applied,59
+719,230,108,2025-12-19,Recruitment Agency,Rejected,49
+720,356,118,2025-12-19,Company Website,Applied,38
+721,194,113,2025-12-20,Naukri,Assessment,61
+722,130,108,2025-12-20,Employee Referral,Applied,53
+723,7,118,2025-12-20,Company Website,Withdrawn,79
+724,92,119,2025-12-20,LinkedIn,Applied,74
+725,89,119,2025-12-20,Naukri,Rejected,35
+726,320,115,2025-12-20,Employee Referral,Applied,66
+727,249,108,2025-12-20,Company Website,Applied,47
+728,389,113,2025-12-20,LinkedIn,Screening,52
+729,304,113,2025-12-20,Employee Referral,Applied,44
+730,319,119,2025-12-21,Recruitment Agency,Screening,82
+731,226,105,2025-12-21,LinkedIn,Applied,64
+732,470,112,2025-12-21,Recruitment Agency,Applied,52
+733,62,115,2025-12-22,LinkedIn,Rejected,41
+734,63,95,2025-12-22,Employee Referral,Applied,65
+735,446,104,2025-12-22,Campus Placement,Applied,76
+736,137,120,2025-12-22,Employee Referral,Screening,80
+737,124,112,2025-12-22,LinkedIn,Rejected,39
+738,453,97,2025-12-22,Indeed,Applied,61
+739,119,111,2025-12-22,LinkedIn,Withdrawn,56
+740,436,105,2025-12-22,Company Website,Applied,77
+741,469,89,2025-12-22,Employee Referral,Applied,62
+742,173,91,2025-12-23,Campus Placement,Applied,48
+743,398,113,2025-12-23,Employee Referral,Screening,59
+744,229,79,2025-12-23,LinkedIn,Applied,51
+745,190,120,2025-12-23,LinkedIn,Applied,63
+746,19,83,2025-12-23,LinkedIn,Applied,66
+747,41,106,2025-12-23,Naukri,Screening,63
+748,334,119,2025-12-23,Naukri,Screening,54
+749,360,106,2025-12-23,LinkedIn,Applied,70
+750,368,104,2025-12-23,Indeed,Applied,73
+751,152,94,2025-12-24,Company Website,Applied,62
+752,420,107,2025-12-24,LinkedIn,Applied,64
+753,335,83,2025-12-24,Recruitment Agency,Withdrawn,68
+754,47,104,2025-12-24,Campus Placement,Applied,68
+755,289,119,2025-12-24,Naukri,Screening,65
+756,189,108,2025-12-25,Indeed,Applied,67
+757,266,104,2025-12-25,LinkedIn,Applied,63
+758,66,119,2025-12-25,Company Website,Applied,80
+759,262,107,2025-12-25,Recruitment Agency,Applied,62
+760,494,96,2025-12-25,LinkedIn,Screening,76
+761,367,68,2025-12-26,Naukri,Applied,62
+762,11,95,2025-12-26,Employee Referral,Applied,74
+763,283,119,2025-12-26,Indeed,Applied,52
+764,360,103,2025-12-26,Employee Referral,Applied,64
+765,133,116,2025-12-26,Indeed,Applied,60
+766,17,105,2025-12-26,Naukri,Rejected,34
+767,339,75,2025-12-26,Company Website,Applied,55
+768,409,107,2025-12-26,Company Website,Applied,64
+769,325,84,2025-12-26,Campus Placement,Applied,62
+770,80,116,2025-12-26,LinkedIn,Rejected,30
+771,312,84,2025-12-26,Indeed,Applied,53
+772,98,114,2025-12-27,Indeed,Screening,64
+773,3,112,2025-12-27,LinkedIn,Applied,71
+774,441,84,2025-12-27,Naukri,Applied,61
+775,195,104,2025-12-27,LinkedIn,Applied,57
+776,10,109,2025-12-27,Company Website,Applied,62
+777,51,120,2025-12-27,Company Website,Applied,58
+778,13,106,2025-12-27,LinkedIn,Applied,59
+779,447,119,2025-12-28,LinkedIn,Applied,59
+780,366,119,2025-12-28,Employee Referral,Applied,47
+781,97,116,2025-12-28,LinkedIn,Applied,82
+782,109,112,2025-12-28,LinkedIn,Applied,54
+783,287,118,2025-12-28,Employee Referral,Applied,55
+784,429,107,2025-12-29,Recruitment Agency,Applied,68
+785,412,120,2025-12-29,LinkedIn,Applied,73
+786,144,119,2025-12-29,Indeed,Applied,47
+787,199,98,2025-12-29,Naukri,Applied,56
+788,225,105,2025-12-29,Company Website,Applied,79
+789,123,111,2025-12-29,Company Website,Applied,70
+790,276,107,2025-12-30,Naukri,Applied,66
+791,83,108,2025-12-30,Company Website,Applied,61
+792,382,112,2025-12-30,Naukri,Applied,74
+793,213,108,2025-12-30,Employee Referral,Applied,77
+794,239,103,2025-12-30,Company Website,Applied,52
+795,83,113,2025-12-31,LinkedIn,Applied,51
+796,404,116,2025-12-31,LinkedIn,Applied,68
+797,114,111,2025-12-31,Naukri,Applied,67
+798,365,78,2025-12-31,Indeed,Applied,55
+799,476,115,2025-12-31,Company Website,Applied,75
+800,372,120,2025-12-31,Company Website,Applied,41
